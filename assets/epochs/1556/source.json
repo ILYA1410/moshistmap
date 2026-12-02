@@ -1,0 +1,51 @@
+{
+  "id": "1556",
+  "year": 1556,
+  "title": "Moscow 1556.jpg",
+  "pageid": 12430823,
+  "source": "https://commons.wikimedia.org/wiki/File:Moscow_1556.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Moscow_1556.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "width": 11576,
+  "height": 8272,
+  "bytes": 12506440,
+  "license": "Public domain",
+  "licenseUrl": "",
+  "creator": "Siegmund Freiherr von Herberstein",
+  "description": "This is map of Moscow by Siegmund Freiherr von Herberstein. Oldest map of Moscow city.",
+  "metadataDate": "1556",
+  "status": "prepared",
+  "sourceLabel": "План Москвы Герберштейна, 1556 · Wikimedia Commons",
+  "pyramid": {
+    "width": 11576,
+    "height": 8272,
+    "maxLevel": 5,
+    "tileSize": 512,
+    "bounds": [
+      [
+        55.74530953295779,
+        37.60863754387408
+      ],
+      [
+        55.75484367958411,
+        37.632353770434285
+      ]
+    ],
+    "url": "assets/epochs/1556/tiles/{level}/{x}/{y}.webp?v=20261120"
+  },
+  "bounds": [
+    [
+      55.74530953295779,
+      37.60863754387408
+    ],
+    [
+      55.75484367958411,
+      37.632353770434285
+    ]
+  ],
+  "georeferencing": {
+    "method": "illustrative_extent",
+    "status": "approximate",
+    "note": "Полная версия перспективного плана с условной географической привязкой."
+  },
+  "tileCount": 543
+}

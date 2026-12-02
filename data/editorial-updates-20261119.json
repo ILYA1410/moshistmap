@@ -1,0 +1,289 @@
+{
+  "remove": [
+    "wd-q2547848",
+    "wd-q1139323"
+  ],
+  "add": [
+    {
+      "id": "curated-christ-saviour-rebuilt",
+      "name": "Храм Христа Спасителя",
+      "year": 2000,
+      "type": "cathedral",
+      "dateLabel": "2000 · освящение восстановленного храма",
+      "dateBasis": "освящение восстановленного храма",
+      "dateSource": "https://patriarchia.ru/church/orgs/temple/org/203",
+      "lat": 55.7445917,
+      "lng": 37.6056139,
+      "wiki": "Храм_Христа_Спасителя",
+      "source": "https://ru.wikipedia.org/wiki/%D0%A5%D1%80%D0%B0%D0%BC_%D0%A5%D1%80%D0%B8%D1%81%D1%82%D0%B0_%D0%A1%D0%BF%D0%B0%D1%81%D0%B8%D1%82%D0%B5%D0%BB%D1%8F",
+      "sources": [
+        "https://ru.wikipedia.org/wiki/%D0%A5%D1%80%D0%B0%D0%BC_%D0%A5%D1%80%D0%B8%D1%81%D1%82%D0%B0_%D0%A1%D0%BF%D0%B0%D1%81%D0%B8%D1%82%D0%B5%D0%BB%D1%8F",
+        "https://patriarchia.ru/church/orgs/temple/org/203"
+      ],
+      "coordinateSource": "https://ru.wikipedia.org/wiki/%D0%A5%D1%80%D0%B0%D0%BC_%D0%A5%D1%80%D0%B8%D1%81%D1%82%D0%B0_%D0%A1%D0%BF%D0%B0%D1%81%D0%B8%D1%82%D0%B5%D0%BB%D1%8F",
+      "description": "Восстановленный кафедральный собор на Волхонке. Великое освящение верхнего храма состоялось в 2000 году; нижний храм был освящён в 1996 году."
+    },
+    {
+      "id": "curated-mosfilmovskaya-house",
+      "name": "Дом на Мосфильмовской",
+      "year": 2011,
+      "type": "skyscraper",
+      "dateLabel": "2011 · завершение строительства",
+      "dateBasis": "завершение строительства",
+      "dateSource": "https://svargogroup.ru/projects/zhiloj-kompleks-dom-na-mosfilmovskoj/",
+      "lat": 55.723278,
+      "lng": 37.527944,
+      "wiki": "Дом_на_Мосфильмовской",
+      "source": "https://ru.wikipedia.org/wiki/%D0%94%D0%BE%D0%BC_%D0%BD%D0%B0_%D0%9C%D0%BE%D1%81%D1%84%D0%B8%D0%BB%D1%8C%D0%BC%D0%BE%D0%B2%D1%81%D0%BA%D0%BE%D0%B9",
+      "sources": [
+        "https://ru.wikipedia.org/wiki/%D0%94%D0%BE%D0%BC_%D0%BD%D0%B0_%D0%9C%D0%BE%D1%81%D1%84%D0%B8%D0%BB%D1%8C%D0%BC%D0%BE%D0%B2%D1%81%D0%BA%D0%BE%D0%B9",
+        "https://svargogroup.ru/projects/zhiloj-kompleks-dom-na-mosfilmovskoj/"
+      ],
+      "coordinateSource": "https://ru.wikipedia.org/wiki/%D0%94%D0%BE%D0%BC_%D0%BD%D0%B0_%D0%9C%D0%BE%D1%81%D1%84%D0%B8%D0%BB%D1%8C%D0%BC%D0%BE%D0%B2%D1%81%D0%BA%D0%BE%D0%B9",
+      "description": "Жилой комплекс по проекту Сергея Скуратова: две разные по высоте башни соединены низким корпусом. Его силуэт стал заметной частью панорамы запада Москвы."
+    },
+    {
+      "id": "curated-patriarshy-bridge",
+      "name": "Патриарший мост",
+      "year": 2004,
+      "type": "bridge",
+      "dateLabel": "2004 · открытие первой части",
+      "dateBasis": "открытие первой части",
+      "dateSource": "https://www.mos.ru/upload/documents/files/5714/AktGIKEBersenevskaya.pdf",
+      "lat": 55.74333,
+      "lng": 37.60889,
+      "wiki": "Патриарший_мост",
+      "source": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B0%D1%82%D1%80%D0%B8%D0%B0%D1%80%D1%88%D0%B8%D0%B9_%D0%BC%D0%BE%D1%81%D1%82",
+      "sources": [
+        "https://ru.wikipedia.org/wiki/%D0%9F%D0%B0%D1%82%D1%80%D0%B8%D0%B0%D1%80%D1%88%D0%B8%D0%B9_%D0%BC%D0%BE%D1%81%D1%82",
+        "https://www.mos.ru/upload/documents/files/5714/AktGIKEBersenevskaya.pdf"
+      ],
+      "coordinateSource": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B0%D1%82%D1%80%D0%B8%D0%B0%D1%80%D1%88%D0%B8%D0%B9_%D0%BC%D0%BE%D1%81%D1%82",
+      "description": "Пешеходный мост через Москву-реку у храма Христа Спасителя. Первая часть открылась в 2004 году, позднее маршрут продлили через остров Балчуг."
+    },
+    {
+      "id": "curated-bagration-bridge",
+      "name": "Мост «Багратион»",
+      "year": 1997,
+      "type": "bridge",
+      "dateLabel": "1997 · открытие моста",
+      "dateBasis": "открытие моста",
+      "dateSource": "https://www.mos.ru/upload/documents/files/4640/Moskovskoenasledie28.pdf",
+      "lat": 55.74833,
+      "lng": 37.54222,
+      "wiki": "Багратион_(мост)",
+      "source": "https://ru.wikipedia.org/wiki/%D0%91%D0%B0%D0%B3%D1%80%D0%B0%D1%82%D0%B8%D0%BE%D0%BD_%28%D0%BC%D0%BE%D1%81%D1%82%29",
+      "sources": [
+        "https://ru.wikipedia.org/wiki/%D0%91%D0%B0%D0%B3%D1%80%D0%B0%D1%82%D0%B8%D0%BE%D0%BD_%28%D0%BC%D0%BE%D1%81%D1%82%29",
+        "https://www.mos.ru/upload/documents/files/4640/Moskovskoenasledie28.pdf"
+      ],
+      "coordinateSource": "https://ru.wikipedia.org/wiki/%D0%91%D0%B0%D0%B3%D1%80%D0%B0%D1%82%D0%B8%D0%BE%D0%BD_%28%D0%BC%D0%BE%D1%81%D1%82%29",
+      "description": "Крытый пешеходный мост между Краснопресненской набережной и набережной Тараса Шевченко. Открытый к 850-летию Москвы мост стал одним из первых сооружений Москва-Сити."
+    },
+    {
+      "id": "curated-moscow-house-music",
+      "name": "Московский международный дом музыки",
+      "year": 2002,
+      "type": "theatre",
+      "dateLabel": "2002 · открытие комплекса",
+      "dateBasis": "открытие комплекса",
+      "dateSource": "https://www.mmdm.ru/history/",
+      "lat": 55.73306,
+      "lng": 37.64667,
+      "wiki": "Дом_музыки_(Москва)",
+      "source": "https://ru.wikipedia.org/wiki/%D0%94%D0%BE%D0%BC_%D0%BC%D1%83%D0%B7%D1%8B%D0%BA%D0%B8_%28%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0%29",
+      "sources": [
+        "https://ru.wikipedia.org/wiki/%D0%94%D0%BE%D0%BC_%D0%BC%D1%83%D0%B7%D1%8B%D0%BA%D0%B8_%28%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0%29",
+        "https://www.mmdm.ru/history/"
+      ],
+      "coordinateSource": "https://ru.wikipedia.org/wiki/%D0%94%D0%BE%D0%BC_%D0%BC%D1%83%D0%B7%D1%8B%D0%BA%D0%B8_%28%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0%29",
+      "description": "Концертный комплекс на Космодамианской набережной, открытый в декабре 2002 года. Его несколько залов предназначены для симфонической, камерной и других видов музыки."
+    },
+    {
+      "id": "curated-russian-impressionism",
+      "name": "Музей русского импрессионизма",
+      "year": 2016,
+      "type": "museum",
+      "dateLabel": "2016 · открытие музея",
+      "dateBasis": "открытие музея",
+      "dateSource": "https://www.rusimp.su/about",
+      "lat": 55.78037,
+      "lng": 37.5704,
+      "wiki": "Музей_русского_импрессионизма",
+      "source": "https://ru.wikipedia.org/wiki/%D0%9C%D1%83%D0%B7%D0%B5%D0%B9_%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D0%B8%D0%BC%D0%BF%D1%80%D0%B5%D1%81%D1%81%D0%B8%D0%BE%D0%BD%D0%B8%D0%B7%D0%BC%D0%B0",
+      "sources": [
+        "https://ru.wikipedia.org/wiki/%D0%9C%D1%83%D0%B7%D0%B5%D0%B9_%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D0%B8%D0%BC%D0%BF%D1%80%D0%B5%D1%81%D1%81%D0%B8%D0%BE%D0%BD%D0%B8%D0%B7%D0%BC%D0%B0",
+        "https://www.rusimp.su/about"
+      ],
+      "coordinateSource": "https://ru.wikipedia.org/wiki/%D0%9C%D1%83%D0%B7%D0%B5%D0%B9_%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D0%B8%D0%BC%D0%BF%D1%80%D0%B5%D1%81%D1%81%D0%B8%D0%BE%D0%BD%D0%B8%D0%B7%D0%BC%D0%B0",
+      "description": "Музей открылся в 2016 году на территории бывшей кондитерской фабрики «Большевик». Экспозиция посвящена русской живописи конца XIX — начала XX века."
+    },
+    {
+      "id": "curated-izmailovo-hotel",
+      "name": "Гостиничный комплекс «Измайлово»",
+      "year": 1980,
+      "type": "house",
+      "dateLabel": "1980 · открытие комплекса",
+      "dateBasis": "открытие комплекса",
+      "dateSource": "https://izmailovo-hotel.com/about-hotel/general-info/",
+      "lat": 55.790034,
+      "lng": 37.748144,
+      "wiki": "Измайлово_(гостиничный_комплекс)",
+      "source": "https://ru.wikipedia.org/wiki/%D0%98%D0%B7%D0%BC%D0%B0%D0%B9%D0%BB%D0%BE%D0%B2%D0%BE_%28%D0%B3%D0%BE%D1%81%D1%82%D0%B8%D0%BD%D0%B8%D1%87%D0%BD%D1%8B%D0%B9_%D0%BA%D0%BE%D0%BC%D0%BF%D0%BB%D0%B5%D0%BA%D1%81%29",
+      "sources": [
+        "https://ru.wikipedia.org/wiki/%D0%98%D0%B7%D0%BC%D0%B0%D0%B9%D0%BB%D0%BE%D0%B2%D0%BE_%28%D0%B3%D0%BE%D1%81%D1%82%D0%B8%D0%BD%D0%B8%D1%87%D0%BD%D1%8B%D0%B9_%D0%BA%D0%BE%D0%BC%D0%BF%D0%BB%D0%B5%D0%BA%D1%81%29",
+        "https://izmailovo-hotel.com/about-hotel/general-info/"
+      ],
+      "coordinateSource": "https://ru.wikipedia.org/wiki/%D0%98%D0%B7%D0%BC%D0%B0%D0%B9%D0%BB%D0%BE%D0%B2%D0%BE_%28%D0%B3%D0%BE%D1%81%D1%82%D0%B8%D0%BD%D0%B8%D1%87%D0%BD%D1%8B%D0%B9_%D0%BA%D0%BE%D0%BC%D0%BF%D0%BB%D0%B5%D0%BA%D1%81%29",
+      "description": "Комплекс высотных гостиничных корпусов у Измайловского парка. Его построили к московским Олимпийским играм 1980 года для размещения гостей столицы."
+    },
+    {
+      "id": "curated-president-hotel",
+      "name": "Президент-Отель",
+      "year": 1983,
+      "type": "house",
+      "dateLabel": "1983 · открытие гостиницы",
+      "dateBasis": "открытие гостиницы",
+      "dateSource": "https://udprf.ru/content/federalnoe-gosudarstvennoe-unitarnoe-predpriyatie-gostinichnyy-kompleks-prezident-otel",
+      "lat": 55.737437,
+      "lng": 37.612667,
+      "wiki": "Президент-Отель",
+      "source": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%B5%D0%B7%D0%B8%D0%B4%D0%B5%D0%BD%D1%82-%D0%9E%D1%82%D0%B5%D0%BB%D1%8C",
+      "sources": [
+        "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%B5%D0%B7%D0%B8%D0%B4%D0%B5%D0%BD%D1%82-%D0%9E%D1%82%D0%B5%D0%BB%D1%8C",
+        "https://udprf.ru/content/federalnoe-gosudarstvennoe-unitarnoe-predpriyatie-gostinichnyy-kompleks-prezident-otel"
+      ],
+      "coordinateSource": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%B5%D0%B7%D0%B8%D0%B4%D0%B5%D0%BD%D1%82-%D0%9E%D1%82%D0%B5%D0%BB%D1%8C",
+      "description": "Гостиница на Большой Якиманке, открытая в апреле 1983 года под названием «Октябрьская». Ступенчатое здание обращено к Москве-реке и историческому центру."
+    },
+    {
+      "id": "curated-mdm",
+      "name": "Московский дворец молодёжи",
+      "year": 1988,
+      "type": "palace",
+      "dateLabel": "1988 · завершение строительства",
+      "dateBasis": "завершение строительства",
+      "dateSource": "https://mdmpalace.ru/events-mdm/istorija-moskovskogo-dvorca-molodezhi/",
+      "lat": 55.72677778,
+      "lng": 37.57961111,
+      "wiki": "Московский_дворец_молодёжи",
+      "source": "https://ru.wikipedia.org/wiki/%D0%9C%D0%BE%D1%81%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D0%B4%D0%B2%D0%BE%D1%80%D0%B5%D1%86_%D0%BC%D0%BE%D0%BB%D0%BE%D0%B4%D1%91%D0%B6%D0%B8",
+      "sources": [
+        "https://ru.wikipedia.org/wiki/%D0%9C%D0%BE%D1%81%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D0%B4%D0%B2%D0%BE%D1%80%D0%B5%D1%86_%D0%BC%D0%BE%D0%BB%D0%BE%D0%B4%D1%91%D0%B6%D0%B8",
+        "https://mdmpalace.ru/events-mdm/istorija-moskovskogo-dvorca-molodezhi/"
+      ],
+      "coordinateSource": "https://ru.wikipedia.org/wiki/%D0%9C%D0%BE%D1%81%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D0%B4%D0%B2%D0%BE%D1%80%D0%B5%D1%86_%D0%BC%D0%BE%D0%BB%D0%BE%D0%B4%D1%91%D0%B6%D0%B8",
+      "description": "Крупный культурный комплекс над станцией «Фрунзенская». Здание позднего советского модернизма возводилось в 1982–1988 годах; сегодня здесь проходят театральные постановки и мюзиклы."
+    },
+    {
+      "id": "curated-druzhba-arena",
+      "name": "Спортивный зал «Дружба»",
+      "year": 1979,
+      "type": "stadium",
+      "dateLabel": "1979 · строительство зала",
+      "dateBasis": "строительство зала",
+      "dateSource": "https://www.luzhniki.ru/objects/zal-druzhba/",
+      "lat": 55.7125,
+      "lng": 37.56666667,
+      "wiki": "Дружба_(стадион,_Москва)",
+      "source": "https://ru.wikipedia.org/wiki/%D0%94%D1%80%D1%83%D0%B6%D0%B1%D0%B0_%28%D1%81%D1%82%D0%B0%D0%B4%D0%B8%D0%BE%D0%BD%2C_%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0%29",
+      "sources": [
+        "https://ru.wikipedia.org/wiki/%D0%94%D1%80%D1%83%D0%B6%D0%B1%D0%B0_%28%D1%81%D1%82%D0%B0%D0%B4%D0%B8%D0%BE%D0%BD%2C_%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0%29",
+        "https://www.luzhniki.ru/objects/zal-druzhba/"
+      ],
+      "coordinateSource": "https://ru.wikipedia.org/wiki/%D0%94%D1%80%D1%83%D0%B6%D0%B1%D0%B0_%28%D1%81%D1%82%D0%B0%D0%B4%D0%B8%D0%BE%D0%BD%2C_%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0%29",
+      "description": "Спортивный зал в Лужниках, построенный к Олимпийским играм 1980 года. Здание с лепестками перекрытия напоминает раскрытый цветок."
+    },
+    {
+      "id": "curated-krylatskoye-track",
+      "name": "Велотрек «Крылатское»",
+      "year": 1979,
+      "type": "stadium",
+      "dateLabel": "1979 · открытие велотрека",
+      "dateBasis": "открытие велотрека",
+      "dateSource": "https://www.mos.ru/upload/documents/files/8011/AKTOsenniibylvar_kopiya.pdf",
+      "lat": 55.763106,
+      "lng": 37.433041,
+      "wiki": "Крылатское_(велотрек)",
+      "source": "https://ru.wikipedia.org/wiki/%D0%9A%D1%80%D1%8B%D0%BB%D0%B0%D1%82%D1%81%D0%BA%D0%BE%D0%B5_%28%D0%B2%D0%B5%D0%BB%D0%BE%D1%82%D1%80%D0%B5%D0%BA%29",
+      "sources": [
+        "https://ru.wikipedia.org/wiki/%D0%9A%D1%80%D1%8B%D0%BB%D0%B0%D1%82%D1%81%D0%BA%D0%BE%D0%B5_%28%D0%B2%D0%B5%D0%BB%D0%BE%D1%82%D1%80%D0%B5%D0%BA%29",
+        "https://www.mos.ru/upload/documents/files/8011/AKTOsenniibylvar_kopiya.pdf"
+      ],
+      "coordinateSource": "https://ru.wikipedia.org/wiki/%D0%9A%D1%80%D1%8B%D0%BB%D0%B0%D1%82%D1%81%D0%BA%D0%BE%D0%B5_%28%D0%B2%D0%B5%D0%BB%D0%BE%D1%82%D1%80%D0%B5%D0%BA%29",
+      "description": "Крытый олимпийский велотрек на западе Москвы. Построенный в 1979 году зал перекрыт двумя большими наклонными оболочками и предназначен для гонок на треке."
+    },
+    {
+      "id": "curated-krylatskoye-metro",
+      "name": "Крылатское (станция метро)",
+      "year": 1989,
+      "type": "station",
+      "dateLabel": "1989 · открытие станции",
+      "dateBasis": "открытие станции",
+      "dateSource": "https://www.mosmetro.ru/about/history",
+      "lat": 55.75667,
+      "lng": 37.40778,
+      "wiki": "Крылатское_(станция_метро)",
+      "source": "https://ru.wikipedia.org/wiki/%D0%9A%D1%80%D1%8B%D0%BB%D0%B0%D1%82%D1%81%D0%BA%D0%BE%D0%B5_%28%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE%29",
+      "sources": [
+        "https://ru.wikipedia.org/wiki/%D0%9A%D1%80%D1%8B%D0%BB%D0%B0%D1%82%D1%81%D0%BA%D0%BE%D0%B5_%28%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE%29",
+        "https://www.mosmetro.ru/about/history"
+      ],
+      "coordinateSource": "https://ru.wikipedia.org/wiki/%D0%9A%D1%80%D1%8B%D0%BB%D0%B0%D1%82%D1%81%D0%BA%D0%BE%D0%B5_%28%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE%29",
+      "description": "Станция метро на западе Москвы, открытая в последний день 1989 года. В её оформлении использованы светлый мрамор и тема физкультуры и спорта."
+    },
+    {
+      "id": "curated-yasenevo-metro",
+      "name": "Ясенево (станция метро)",
+      "year": 1990,
+      "type": "station",
+      "dateLabel": "1990 · открытие станции",
+      "dateBasis": "открытие станции",
+      "dateSource": "https://www.metrostroy.ru/projects/history/",
+      "lat": 55.60611,
+      "lng": 37.53306,
+      "wiki": "Ясенево_(станция_метро)",
+      "source": "https://ru.wikipedia.org/wiki/%D0%AF%D1%81%D0%B5%D0%BD%D0%B5%D0%B2%D0%BE_%28%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE%29",
+      "sources": [
+        "https://ru.wikipedia.org/wiki/%D0%AF%D1%81%D0%B5%D0%BD%D0%B5%D0%B2%D0%BE_%28%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE%29",
+        "https://www.metrostroy.ru/projects/history/"
+      ],
+      "coordinateSource": "https://ru.wikipedia.org/wiki/%D0%AF%D1%81%D0%B5%D0%BD%D0%B5%D0%B2%D0%BE_%28%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE%29",
+      "description": "Станция Калужско-Рижской линии на юго-западе Москвы. Ряды круглых колонн облицованы зеленоватым мрамором; станция открылась в январе 1990 года."
+    }
+  ],
+  "update": [
+    {
+      "id": "wd-q1327180",
+      "fields": {
+        "year": 1987,
+        "name": "Палеонтологический музей — новое здание",
+        "dateLabel": "1987 · открытие нынешнего здания",
+        "dateBasis": "Открытие нынешнего здания музея. Сам музей основан в 1937 году.",
+        "dateSource": "https://www.paleo.ru/museum/about/",
+        "description": "Краснокирпичное здание Палеонтологического музея имени Ю. А. Орлова открылось для посетителей в 1987 году. Его залы посвящены развитию жизни на Земле, а само здание напоминает крепость с башнями."
+      },
+      "sources": [
+        "https://www.paleo.ru/museum/about/"
+      ]
+    },
+    {
+      "id": "wd-q595937",
+      "fields": {
+        "type": "stadium"
+      }
+    },
+    {
+      "id": "wd-q1190634",
+      "fields": {
+        "type": "stadium"
+      }
+    },
+    {
+      "id": "wd-q2608102",
+      "fields": {
+        "type": "stadium"
+      }
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "id": "1915",
+  "year": 1915,
+  "title": "1915 Suvorin map of Moscow.jpg",
+  "pageid": 74199601,
+  "source": "https://commons.wikimedia.org/wiki/File:1915_Suvorin_map_of_Moscow.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0f/1915_Suvorin_map_of_Moscow.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "width": 7464,
+  "height": 10375,
+  "bytes": 20243286,
+  "license": "Public domain",
+  "licenseUrl": "",
+  "creator": "Unknown authorUnknown author",
+  "description": "The 1915 map of Moscow, ed. S.S.Suvorin",
+  "metadataDate": "1915",
+  "status": "prepared",
+  "sourceLabel": "План Москвы, издание Суворина, 1915 · Wikimedia Commons",
+  "pyramid": {
+    "width": 6904,
+    "height": 10375,
+    "maxLevel": 5,
+    "tileSize": 512,
+    "bounds": [
+      [
+        55.68144225435402,
+        37.523576803802506
+      ],
+      [
+        55.86006391769038,
+        37.73487209281703
+      ]
+    ],
+    "url": "assets/epochs/1915/tiles/{level}/{x}/{y}.webp"
+  },
+  "bounds": [
+    [
+      55.68144225435402,
+      37.523576803802506
+    ],
+    [
+      55.86006391769038,
+      37.73487209281703
+    ]
+  ],
+  "georeferencing": {
+    "method": "manual_affine",
+    "status": "approximate",
+    "note": "Ручная привязка исторического плана; точность уточняется.",
+    "overviewSize": [
+      1295,
+      1800
+    ],
+    "controlPoints": [
+      [
+        581.8,
+        1002.8,
+        55.76024,
+        37.61866,
+        "Большой театр"
+      ],
+      [
+        538,
+        1083.4,
+        55.7537,
+        37.6115,
+        "Манеж"
+      ],
+      [
+        502,
+        1165.4,
+        55.7446,
+        37.6055,
+        "Храм Христа Спасителя"
+      ],
+      [
+        602,
+        1072,
+        55.7547,
+        37.6215,
+        "Верхние торговые ряды"
+      ],
+      [
+        558.4,
+        1108.8,
+        55.7499,
+        37.6158,
+        "Большой Кремлёвский дворец"
+      ]
+    ],
+    "controlPointResidualMetres": [
+      51.99977328192728,
+      100.53072923854667,
+      30.622399614118503,
+      53.726629177594866,
+      89.02064299980478
+    ],
+    "accuracyWarning": "Fit residual is not absolute geographic accuracy; points were manually measured."
+  },
+  "tileCount": 404
+}

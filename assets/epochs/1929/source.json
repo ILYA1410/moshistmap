@@ -1,0 +1,126 @@
+{
+  "id": "1929",
+  "year": 1929,
+  "title": "1929 moskwa w planakh.jpg",
+  "pageid": 135769564,
+  "source": "https://commons.wikimedia.org/wiki/File:1929_moskwa_w_planakh.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e4/1929_moskwa_w_planakh.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "width": 14400,
+  "height": 14400,
+  "bytes": 39623330,
+  "license": "Public domain",
+  "licenseUrl": "",
+  "creator": "М.: \"Мосрекламсправиздат\"",
+  "description": "Собранная карта Москвы 1929 года из справочника-путеводителя \"Москва в планах\".",
+  "metadataDate": "1929",
+  "status": "prepared",
+  "sourceLabel": "Москва в планах, 1929 · Wikimedia Commons",
+  "pyramid": {
+    "width": 14400,
+    "height": 14400,
+    "maxLevel": 5,
+    "tileSize": 512,
+    "bounds": [
+      [
+        55.692168068948185,
+        37.502516477629996
+      ],
+      [
+        55.83290298599369,
+        37.75265704797998
+      ]
+    ],
+    "url": "assets/epochs/1929/tiles/{level}/{x}/{y}.webp?v=20261119-2"
+  },
+  "bounds": [
+    [
+      55.692168068948185,
+      37.502516477629996
+    ],
+    [
+      55.83290298599369,
+      37.75265704797998
+    ]
+  ],
+  "georeferencing": {
+    "method": "manual_similarity",
+    "status": "approximate",
+    "overviewSize": [
+      1400,
+      1400
+    ],
+    "controlPoints": [
+      [
+        640,
+        773,
+        55.75595,
+        37.61773,
+        "Угловая Арсенальная башня"
+      ],
+      [
+        611,
+        839,
+        55.74891,
+        37.61254,
+        "Водовзводная башня"
+      ],
+      [
+        674,
+        829,
+        55.749742,
+        37.623239,
+        "Беклемишевская башня"
+      ],
+      [
+        666,
+        800,
+        55.75254,
+        37.62155,
+        "Спасская башня"
+      ],
+      [
+        310,
+        1062,
+        55.7261,
+        37.5566,
+        "Новодевичий монастырь"
+      ],
+      [
+        973,
+        387,
+        55.79338,
+        37.6755,
+        "Сокольнический круг"
+      ]
+    ],
+    "controlPointResidualMetres": [
+      89.6,
+      59.9,
+      23.9,
+      8.3,
+      93.5,
+      74.4
+    ],
+    "independentCheckPoints": [
+      {
+        "name": "Колокольня Ивана Великого",
+        "overviewPixel": [
+          647,
+          820
+        ],
+        "errorMetres": 59.3
+      },
+      {
+        "name": "Троицкая башня",
+        "overviewPixel": [
+          626,
+          803
+        ],
+        "errorMetres": 71.9
+      }
+    ],
+    "accuracyWarning": "Kremlin controls and independent features constrain local alignment; historical drawing distortions remain outside this area.",
+    "note": "Привязка уточнена по углам Кремля и Спасской башне. Поворот и единый масштаб без аффинного среза."
+  },
+  "tileCount": 1151
+}

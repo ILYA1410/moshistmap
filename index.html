@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#164b8e">
+  <meta name="description" content="Историческая карта Москвы: планы города, архитектура и памятники разных эпох.">
+  <title>Потенциал — интерактивная историческая карта Москвы</title>
+  <link rel="icon" type="image/png" href="logo.png">
+  <link rel="apple-touch-icon" href="logo.png">
+  <link rel="stylesheet" href="assets/vendor/leaflet.css">
+  <link rel="stylesheet" href="style.css?v=20261120">
+  <script src="assets/vendor/leaflet.js" defer></script>
+  <script src="assets/epochs/historic-layer.js?v=20261119" defer></script>
+  <script src="app.js?v=20261120" defer></script>
+</head>
+<body>
+  <aside class="sidebar" aria-label="Поиск и выбор эпохи">
+    <header class="brand"><img class="brand-logo" src="logo.png" alt="Логотип проекта «Потенциал»" width="64" height="64"><div><span class="eyebrow">Интерактивная историческая<br>карта Москвы</span><h1>Потенциал</h1></div></header>
+    <button id="mobile-panel-toggle" class="mobile-panel-toggle" aria-controls="sidebar-panel" aria-expanded="false"><span>Поиск и эпохи</span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m5 7 5 5 5-5"/></svg></button>
+    <div id="sidebar-panel" class="sidebar-panel">
+    <p class="intro">Проект для школьников Москвы,<br>помогающий изучить родной город</p>
+    <div class="search-wrap"><label class="sr-only" for="search">Найти место или школу</label><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Место или номер школы" autocomplete="off" aria-controls="results"><button id="clear-search" aria-label="Очистить поиск" hidden>×</button></div>
+    <div id="results" class="results" aria-live="polite" hidden></div>
+    <div class="section-label">Выберите эпоху <span aria-hidden="true">↕</span></div>
+    <nav id="epochs" class="epochs" aria-label="Эпохи Москвы"></nav>
+    <div class="layer-controls"><label class="check-label"><input id="schools" type="checkbox"><span>Московские школы</span><small id="school-count"></small></label><p id="school-note" class="small-note" hidden></p></div>
+    <div class="sidebar-bottom"><button id="about-button" class="text-button">О проекте <span>ⓘ</span></button></div>
+    <footer>Проект разработан <strong>Терещенко Матвеем</strong>, ОЧУ СОШ «Потенциал» совместно с Инжинириумом МГТУ им. Баумана</footer>
+    </div>
+  </aside>
+  <main class="map-shell">
+    <div id="map" aria-label="Интерактивная карта Москвы"></div>
+    <div class="map-heading"><span class="eyebrow" id="map-kicker">МОСКВА НА ПЛАНЕ ГОРОДА</span><div><span id="map-year">1852</span><span class="map-heading-rule"></span><p id="map-description"></p></div></div>
+    <div class="map-tools"><button id="home-map" title="Вернуться к центру Москвы" aria-label="Вернуться к центру Москвы">⌖</button><button id="zoom-in" aria-label="Приблизить карту">+</button><button id="zoom-out" aria-label="Отдалить карту">−</button></div>
+    <div class="map-status" id="map-status" role="status"></div>
+    <div class="map-bottom"><div class="map-caption"><span class="status-dot"></span><span id="visible-count"></span></div><label class="opacity-control" id="opacity-control">Старинный план <input id="opacity" type="range" min="0" max="100" value="100" aria-label="Непрозрачность исторической карты"></label></div>
+    <div class="map-source" id="map-source"></div>
+    <div class="loading" id="loading"><img src="logo.png" alt="" width="90" height="90"><span>Открываем карту Москвы…</span></div>
+  </main>
+  <dialog id="place-dialog" class="place-dialog"><button class="dialog-close" id="close-place" aria-label="Закрыть справку">×</button><div id="place-content"></div></dialog>
+  <dialog id="about-dialog" class="about-dialog"><button class="dialog-close" id="close-about" aria-label="Закрыть окно">×</button><div class="about-brand"><img src="logo.png" alt="Логотип проекта «Потенциал»" width="80" height="80"><div><span class="eyebrow">Историческая карта Москвы</span><h2>Потенциал</h2></div></div><p><strong>«Потенциал» — школьный проект Терещенко Матвея для учеников начальных и средних классов.</strong></p><p>Учёба всё чаще выходит за страницы учебника и переходит в цифровую среду. Мы хотим, чтобы электронные ресурсы помогали школьникам лучше понимать отечественную историю и узнавать свой родной город.</p><p>На интерактивной карте географические координаты связываются с историческими событиями, архитектурными памятниками и биографиями известных людей. Переключая эпохи и открывая карточки мест, можно увидеть, как росла и менялась Москва.</p><h3>Документация</h3><div class="project-files"><a class="file-button" href="docs/documentation.pdf" target="_blank" rel="noopener">Открыть в браузере</a><a class="file-download" href="docs/documentation.odt" download>Скачать ODT</a></div><h3>Презентация</h3><div class="project-files"><a class="file-button" href="docs/presentation.pdf" target="_blank" rel="noopener">Открыть в браузере</a><a class="file-download" href="docs/presentation.pptx" download>Скачать PPTX</a></div></dialog>
+  <noscript>Для интерактивной карты необходимо включить JavaScript.</noscript>
+</body>
+</html>

@@ -1,0 +1,110 @@
+{
+  "id": "1818",
+  "year": 1818,
+  "title": "1818 moscow-cheliev.jpg",
+  "pageid": 36669768,
+  "source": "https://commons.wikimedia.org/wiki/File:1818_moscow-cheliev.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/32/1818_moscow-cheliev.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "width": 31729,
+  "height": 29980,
+  "bytes": 65460166,
+  "license": "Public domain",
+  "licenseUrl": "",
+  "creator": "\nЧелиев, Егор Герасимович.",
+  "description": "\"Прожектированный планъ столичнаго города Москвы\". План сочинен при комиссии для строений в Москве в 1818 году. Составил Егор Челиев, гравировал А. Флоров. Римскими цифрами обозначены части города. Отделения города обозначены латинскими буквами. Карта раскрашена вручную акварелью. Масштаб 1:12600.",
+  "metadataDate": "1818",
+  "status": "prepared",
+  "sourceLabel": "Прожектированный план Москвы Егора Челиева, 1818 · Wikimedia Commons",
+  "pyramid": {
+    "width": 31729,
+    "height": 30249,
+    "maxLevel": 6,
+    "tileSize": 512,
+    "bounds": [
+      [
+        55.69483675704752,
+        37.51556575998738
+      ],
+      [
+        55.81921088874567,
+        37.74741434005226
+      ]
+    ],
+    "url": "assets/epochs/1818/tiles/{level}/{x}/{y}.webp?v=20261119-2"
+  },
+  "bounds": [
+    [
+      55.69483675704752,
+      37.51556575998738
+    ],
+    [
+      55.81921088874567,
+      37.74741434005226
+    ]
+  ],
+  "georeferencing": {
+    "method": "manual_similarity",
+    "status": "approximate",
+    "overviewSize": [
+      1400,
+      1323
+    ],
+    "controlPoints": [
+      [
+        612,
+        684,
+        55.75595,
+        37.61773,
+        "Угловая Арсенальная башня"
+      ],
+      [
+        584,
+        766,
+        55.74891,
+        37.61254,
+        "Водовзводная башня"
+      ],
+      [
+        653,
+        750,
+        55.749742,
+        37.623239,
+        "Беклемишевская башня"
+      ],
+      [
+        642,
+        717,
+        55.75254,
+        37.62155,
+        "Спасская башня"
+      ]
+    ],
+    "controlPointResidualMetres": [
+      20.1,
+      12.3,
+      7.3,
+      27.3
+    ],
+    "independentCheckPoints": [
+      {
+        "name": "Колокольня Ивана Великого",
+        "overviewPixel": [
+          623,
+          736
+        ],
+        "errorMetres": 22.4
+      },
+      {
+        "name": "Троицкая башня",
+        "overviewPixel": [
+          596,
+          718
+        ],
+        "errorMetres": 24.9
+      }
+    ],
+    "accuracyWarning": "Kremlin controls and independent features constrain local alignment; historical drawing distortions remain outside this area.",
+    "note": "Привязка уточнена по углам Кремля и Спасской башне. Поворот и единый масштаб без аффинного среза."
+  },
+  "tileCount": 4975
+}

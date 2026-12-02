@@ -1,0 +1,85 @@
+{
+  "id": "1888",
+  "year": 1888,
+  "title": "Leveling plan of Moscow, 1888.jpg",
+  "pageid": 163738930,
+  "source": "https://commons.wikimedia.org/wiki/File:Leveling_plan_of_Moscow,_1888.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Leveling_plan_of_Moscow%2C_1888.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "width": 29749,
+  "height": 30000,
+  "bytes": 128170883,
+  "license": "Public domain",
+  "licenseUrl": "",
+  "creator": "Dmitry Roshkov",
+  "description": "Нивелирный план города Москвы. Составлен на основании тригонометрической по съемке и нивелировке города в 1874-77 гг. меж. инж. Н.Н. Смирновым и Д.П. Рашковым и дополнен окрестностями топографической съемки 1878-86 гг. 2-е изд. Московской Городской Думы 1888 г. М., 1888. 6 листов размером 68,8×101,5 см.",
+  "metadataDate": "1988",
+  "status": "prepared",
+  "dateVerification": "The file Date field says1988 in error; full title, description and second-edition imprint explicitly state1888.",
+  "sourceLabel": "Нивелирный план Москвы, 1888 · Wikimedia Commons",
+  "pyramid": {
+    "width": 28814,
+    "height": 30000,
+    "maxLevel": 6,
+    "tileSize": 512,
+    "bounds": [
+      [
+        55.67069108744251,
+        37.490106266661776
+      ],
+      [
+        55.843329655992655,
+        37.784778894821294
+      ]
+    ],
+    "url": "assets/epochs/1888/tiles/{level}/{x}/{y}.webp"
+  },
+  "bounds": [
+    [
+      55.67069108744251,
+      37.490106266661776
+    ],
+    [
+      55.843329655992655,
+      37.784778894821294
+    ]
+  ],
+  "georeferencing": {
+    "method": "manual_affine",
+    "status": "approximate",
+    "note": "Ручная привязка исторического плана; точность уточняется.",
+    "overviewSize": [
+      1388,
+      1400
+    ],
+    "controlPoints": [
+      [
+        615.8,
+        731.7,
+        55.75254,
+        37.62155,
+        "Спасская башня"
+      ],
+      [
+        604,
+        659.8,
+        55.76024,
+        37.61866,
+        "Большой театр"
+      ],
+      [
+        570,
+        725,
+        55.75263,
+        37.61208,
+        "Кутафья башня"
+      ]
+    ],
+    "controlPointResidualMetres": [
+      2.7361586456474647e-09,
+      2.3440831832550977e-09,
+      2.3440831832550977e-09
+    ],
+    "accuracyWarning": "Fit residual is not absolute geographic accuracy; points were manually measured."
+  },
+  "tileCount": 4543
+}

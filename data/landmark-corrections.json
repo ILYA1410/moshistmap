@@ -1,0 +1,325 @@
+[
+  {
+    "id": "wd-q1472498",
+    "action": "update",
+    "fields": {
+      "year": 1821,
+      "dateLabel": "1821 · открытие Верхнего сада",
+      "dateBasis": "Верхняя часть сада открылась в 1821 году; устройство ансамбля продолжалось в 1821–1823 годах. Год 1812 относится к войне, а не к открытию сада.",
+      "source": "https://kreml.ru/ru/calendar/lectures/lekcionnaia-programma-aleksandrovskii-sad-memori",
+      "description": "Александровский сад устроен у западной стены Кремля после заключения Неглинной в подземный коллектор. Верхний сад открылся в 1821 году; работы над ансамблем продолжались до 1823 года.",
+      "dateReviewStatus": "reviewed-source",
+      "dateNeedsReview": false
+    },
+    "reason": "1812 ошибочно принят за основание сада.",
+    "sources": [
+      "https://kreml.ru/ru/calendar/lectures/lekcionnaia-programma-aleksandrovskii-sad-memori",
+      "https://www.mos.ru/upload/documents/files/Pochetnierestavratori2014%281%29.pdf"
+    ]
+  },
+  {
+    "id": "wd-q187531",
+    "action": "update",
+    "fields": {
+      "year": 1818,
+      "dateLabel": "1818 · открытие памятника",
+      "dateBasis": "Памятник был торжественно открыт 20 февраля (4 марта) 1818 года. Дата 1813 не является датой открытия.",
+      "source": "https://www.prlib.ru/history/619072",
+      "description": "Памятник Кузьме Минину и Дмитрию Пожарскому работы Ивана Мартоса открыт на Красной площади в 1818 году. Первоначально он стоял перед Верхними торговыми рядами, а в 1930-е годы был перенесён к храму Василия Блаженного.",
+      "dateReviewStatus": "reviewed-source",
+      "dateNeedsReview": false
+    },
+    "reason": "Исправлена дата открытия; отдельно объяснена позднейшая перестановка.",
+    "sources": [
+      "https://www.prlib.ru/history/619072",
+      "https://historyrussia.org/sobytiya/4-marta-1818-goda-byl-otkryt-pamyatnik-kuzme-mininu-i-dmitriyu-pozharskomu.html"
+    ]
+  },
+  {
+    "id": "wd-q1369676",
+    "action": "update",
+    "fields": {
+      "year": 1824,
+      "dateLabel": "1824 · открытие Малого театра в этом здании",
+      "dateBasis": "1756 относится к предыстории университетского театра; история Малого театра в здании на Театральной площади начинается 26 октября 1824 года.",
+      "source": "https://www.maly.ru/news/2292",
+      "description": "Малый театр открылся в перестроенном доме купца Варгина на нынешней Театральной площади в 1824 году. Его предыстория связана с московской драматической труппой XVIII века, но самостоятельная сцена появилась именно здесь.",
+      "dateReviewStatus": "reviewed-source",
+      "dateNeedsReview": false
+    },
+    "reason": "Фондирование предшествующей труппы ошибочно выдано за появление нынешнего Малого театра.",
+    "sources": [
+      "https://www.maly.ru/news/2292"
+    ]
+  },
+  {
+    "id": "wd-q4449596",
+    "action": "remove",
+    "fields": {},
+    "reason": "Таганская тюрьма снесена; не относится к сохранившимся достопримечательностям. Источники расходятся о 1958/1960, но сам факт утраты однозначен.",
+    "sources": [
+      "https://museum-taganka.ru/tagan%D0%BA%D0%B0/repress/taganskaya-prison/",
+      "https://electro.nekrasovka.ru/books/6176273/pages/1"
+    ]
+  },
+  {
+    "id": "wd-q4343457",
+    "action": "remove",
+    "fields": {},
+    "reason": "Это старый памятник Скобелеву на Тверской площади, уничтоженный в 1918 году. Его нельзя выдавать за новый памятник 2014 года в другом месте.",
+    "sources": [
+      "https://ru.wikipedia.org/wiki/Памятник_генералу_Скобелеву_(Москва)",
+      "https://www.mosantico.ru/nashi-proekty/katalog-kollektsii-faleristiki-m-trenihina/o-vzglyadah-mihaila-dmitrievicha-skobeleva/"
+    ]
+  },
+  {
+    "id": "wd-q4453436",
+    "action": "remove",
+    "fields": {},
+    "reason": "Дублирует то же здание, которое уже представлено записью театра Маяковского. Официальный театр подтверждает историческое имя Парадиз у этого здания.",
+    "sources": [
+      "https://www.mayakovsky.ru/about/history/history_theatre/teatr-im-vl-mayakovskogo/",
+      "https://www.mayakovsky.ru/press/gorod-na-pamyat-587-teatr-mayakovskogo-i-gitis/"
+    ]
+  },
+  {
+    "id": "wd-q1503571",
+    "action": "update",
+    "fields": {
+      "name": "Здание театра Маяковского — бывший «Парадиз»",
+      "year": 1886,
+      "dateLabel": "1886 · открытие здания театра «Парадиз»",
+      "dateBasis": "Здание открыто для труппы Парадиза в 1886 году; Театр Революции, предшественник театра Маяковского, появился здесь в 1922 году.",
+      "source": "https://www.mayakovsky.ru/press/gorod-na-pamyat-587-teatr-mayakovskogo-i-gitis/",
+      "description": "В перестроенном особняке на Большой Никитской в 1886 году открылся театр «Парадиз». В 1922 году здесь начал работать Театр Революции, позднее получивший имя Владимира Маяковского.",
+      "dateReviewStatus": "reviewed-source",
+      "dateNeedsReview": false
+    },
+    "reason": "Уточнено, что XIX век относится к зданию, а не к основанию театральной организации.",
+    "sources": [
+      "https://www.mayakovsky.ru/press/gorod-na-pamyat-587-teatr-mayakovskogo-i-gitis/"
+    ]
+  },
+  {
+    "id": "wd-q2017059",
+    "action": "remove",
+    "fields": {},
+    "reason": "«Александровский дворец» 1908 года в этой записи — ювелирное пасхальное яйцо Фаберже из Оружейной палаты, не здание или городская достопримечательность.",
+    "sources": [
+      "https://ru.wikipedia.org/wiki/Александровский_дворец_(яйцо_Фаберже)",
+      "https://www.wikidata.org/wiki/Q2017059"
+    ]
+  },
+  {
+    "id": "wd-q5499",
+    "action": "remove",
+    "fields": {},
+    "reason": "Московский метрополитен — транспортная сеть, а не отдельный объект с единственной точкой. В каталоге уже есть конкретные исторические станции.",
+    "sources": [
+      "https://www.mosmetro.ru/about/history"
+    ]
+  },
+  {
+    "id": "wd-q4094592",
+    "action": "update",
+    "fields": {
+      "year": 1912,
+      "dateLabel": "1912 · открытие исторического каменного моста",
+      "dateBasis": "1788 относится к прежнему деревянному мосту. Исторические опоры и монументальное оформление нынешнего Бородинского моста созданы в 1911–1912 годах.",
+      "source": "https://www.mos.ru/upload/documents/files/9263/Moskovskoenasledievipysk50.pdf",
+      "description": "Бородинский мост сооружён в 1911–1912 годах как памятник столетию Отечественной войны. Нынешний мост сохраняет исторические опоры и оформление, хотя его пролётные конструкции позднее заменяли.",
+      "dateReviewStatus": "reviewed-source",
+      "dateNeedsReview": false
+    },
+    "reason": "Нынешний архитектурный объект ошибочно датирован первым деревянным предшественником.",
+    "sources": [
+      "https://www.mos.ru/upload/documents/files/9263/Moskovskoenasledievipysk50.pdf",
+      "https://www.mos.ru/upload/documents/files/6080/AktKievskayapl%28Moyaylica%29.pdf"
+    ]
+  },
+  {
+    "id": "wd-q53498088",
+    "action": "update",
+    "fields": {
+      "year": 1913,
+      "dateLabel": "1913 · создание скульптуры; на Пречистенке с 1972",
+      "dateBasis": "Скульптура действительно создана в 1913 году, а в 1972 году перенесена на нынешнее место. На карте показаны нынешние координаты.",
+      "source": "https://um.mos.ru/content/iblock/f6a/Moscov_Sculpture_Web.pdf",
+      "description": "Сергей Меркуров создал эту гранитную скульптуру Льва Толстого в 1913 году. В 1928 году её установили на Девичьем поле, а в 1972 году перенесли во двор музея Толстого на Пречистенке, где она находится сегодня.",
+      "dateReviewStatus": "reviewed-source",
+      "dateNeedsReview": false
+    },
+    "reason": "Дата 1913 не ошибка: это дата создания. Исправлена вводящая в заблуждение подпись и объяснены современные координаты.",
+    "sources": [
+      "https://um.mos.ru/content/iblock/f6a/Moscov_Sculpture_Web.pdf",
+      "https://www.mos.ru/upload/photobank/common/upload/533-pp_15_noyabrya_2011_g.pdf"
+    ]
+  },
+  {
+    "id": "wd-q53873568",
+    "action": "update",
+    "fields": {
+      "year": 1913,
+      "dateLabel": "1911–1913 · создание скульптуры",
+      "dateBasis": "Интервал создания 1911–1913; для распределения по эпохам взят последний год. На нынешнем месте на могиле Меркурова скульптура стоит с 1955 года.",
+      "description": "Сергей Меркуров работал над скульптурой «Мысль» в 1911–1913 годах. Первоначально она стояла на Цветном бульваре, а в 1955 году была перенесена на могилу скульптора на Новодевичьем кладбище.",
+      "dateReviewStatus": "reviewed-source",
+      "dateNeedsReview": false
+    },
+    "reason": "Исправлено превращение начала интервала в точную дату создания; объяснён позднейший перенос.",
+    "sources": [
+      "https://ru.wikipedia.org/wiki/Мысль_(скульптура)"
+    ]
+  },
+  {
+    "id": "wd-q4453407",
+    "action": "update",
+    "fields": {
+      "year": 1982,
+      "dateLabel": "1982 · переезд театра в Москву",
+      "dateBasis": "В 1939 году театр был основан в Ленинграде; московская история нынешнего «Сатирикона» начинается с переезда в 1982 году.",
+      "source": "https://www.mos.ru/upload/documents/oiv/moskva_kulturnaya.pdf",
+      "description": "Театр ведёт историю от Ленинградского театра эстрады и миниатюр Аркадия Райкина. В Москву он переехал в 1982 году, а название «Сатирикон» получил в 1987 году.",
+      "dateReviewStatus": "reviewed-source",
+      "dateNeedsReview": false
+    },
+    "reason": "Ленинградская дата основания не должна помещать этот объект на московскую карту 1930-х.",
+    "sources": [
+      "https://www.mos.ru/upload/documents/oiv/moskva_kulturnaya.pdf",
+      "https://russianartarchive.net/en/catalogue/organization/OBAFX"
+    ]
+  },
+  {
+    "id": "wd-q190694",
+    "action": "update",
+    "fields": {
+      "year": 1995,
+      "dateLabel": "1995 · открытие музея для посетителей",
+      "dateBasis": "Организация создана в 1986 году, официальное открытие музейного комплекса на Поклонной горе состоялось 9 мая 1995 года.",
+      "source": "https://www.victorymuseum.ru/about/about-museum/",
+      "dateReviewStatus": "reviewed-source",
+      "dateNeedsReview": false
+    },
+    "reason": "Для архитектурной точки на Поклонной горе выбрано открытие существующего комплекса, а не административное учреждение музея.",
+    "sources": [
+      "https://www.victorymuseum.ru/about/about-museum/"
+    ]
+  },
+  {
+    "id": "wd-q4314464",
+    "action": "update",
+    "fields": {
+      "name": "Фундаментальная библиотека МГУ",
+      "year": 2005,
+      "dateLabel": "2005 · открытие здания Фундаментальной библиотеки",
+      "dateBasis": "Научная библиотека МГУ основана в 1755 году, но отмеченные координаты относятся к новому зданию на Ломоносовском проспекте, открытому в 2005 году.",
+      "source": "https://nbmgu.ru/readers/faq/",
+      "description": "Новое здание Фундаментальной библиотеки МГУ на Ломоносовском проспекте открылось в 2005 году. Сама Научная библиотека Московского университета значительно старше: её история начинается в 1755 году.",
+      "dateReviewStatus": "reviewed-source",
+      "dateNeedsReview": false
+    },
+    "reason": "Координаты современного корпуса нельзя выдавать за местоположение библиотеки XVIII века.",
+    "sources": [
+      "https://nbmgu.ru/readers/faq/",
+      "https://letopis.msu.ru/content/slovo-o-moskovskom-universitete-2005"
+    ]
+  },
+  {
+    "id": "wd-q666886",
+    "action": "update",
+    "fields": {
+      "year": 1918,
+      "dateLabel": "1918 · открытие нынешнего здания вокзала",
+      "dateBasis": "Первый Брянский вокзал открыт в 1899 году; отмеченное архитектурное здание Ивана Рерберга и Владимира Шухова сооружено в 1914–1918 годах.",
+      "source": "https://www.mos.ru/upload/documents/files/4640/Moskovskoenasledie28.pdf",
+      "description": "Нынешнее здание Киевского вокзала построено в 1914–1918 годах по проекту Ивана Рерберга. Инженер Владимир Шухов спроектировал стальные конструкции перекрытия над платформами.",
+      "dateReviewStatus": "reviewed-source",
+      "dateNeedsReview": false
+    },
+    "reason": "Различены первый вокзал и нынешнее архитектурное здание.",
+    "sources": [
+      "https://www.mos.ru/upload/documents/files/4640/Moskovskoenasledie28.pdf",
+      "https://www.culture.ru/materials/253379/vokzaly-moskvy-i-peterburga-pamyatniki-arkhitektury"
+    ]
+  },
+  {
+    "id": "wd-q4146725",
+    "action": "update",
+    "fields": {
+      "year": 1934,
+      "dateLabel": "1934 · создание Государственного литературного музея",
+      "dateBasis": "1921 относится к идеям и музеям-предшественникам. Государственный литературный музей создан приказом 16 июля 1934 года.",
+      "source": "https://www.goslitmuz.ru/museums/history/",
+      "dateReviewStatus": "reviewed-source",
+      "dateNeedsReview": false
+    },
+    "reason": "Уточнена дата самого учреждения вместо предпосылок его создания.",
+    "sources": [
+      "https://www.goslitmuz.ru/museums/history/",
+      "https://www.goslitmuz.ru/poster/9699/"
+    ]
+  },
+  {
+    "id": "wd-q2547444",
+    "action": "update",
+    "fields": {
+      "year": 1984,
+      "dateLabel": "1984 · первое открытие станции",
+      "dateBasis": "Станция впервые открыта 30 декабря 1984 года. После затопления участка закрывалась до 9 февраля 1985 года; последнее число нельзя считать первым открытием.",
+      "source": "https://www.mosmetro.ru/about/history",
+      "dateReviewStatus": "reviewed-source",
+      "dateNeedsReview": false
+    },
+    "reason": "Автоматический выбор последнего года из поля спутал повторное и первое открытие.",
+    "sources": [
+      "https://www.mosmetro.ru/about/history",
+      "https://ru.wikipedia.org/wiki/Орехово_(станция_метро)"
+    ]
+  },
+  {
+    "id": "wd-q1200768",
+    "action": "update",
+    "fields": {
+      "dateLabel": "2002 · повторное открытие после реконструкции",
+      "dateBasis": "Первое открытие станции «Ленинские горы» состоялось в 1959 году; на современной карте отмечена станция после полной перестройки и повторного открытия в декабре 2002 года.",
+      "dateReviewStatus": "reviewed-source",
+      "dateNeedsReview": false
+    },
+    "reason": "Год 2002 допустим для реконструированного объекта, но не как дата его первого открытия.",
+    "sources": [
+      "https://www.mgpu.ru/wp-content/uploads/2019/10/Ot-Sokolnikov-po-parkam-na-metro.-Dor.pdf",
+      "https://ru.wikipedia.org/wiki/Воробьёвы_горы_(станция_метро)"
+    ]
+  },
+  {
+    "id": "wd-q28381465",
+    "action": "update",
+    "fields": {
+      "dateLabel": "конец 1850-х · строительство дома",
+      "dateBasis": "Источник указывает конец 1850-х годов; числовой год служит только распределению по эпохам, а не точной датировкой.",
+      "datePrecision": 8,
+      "dateReviewStatus": "reviewed-source",
+      "dateNeedsReview": false
+    },
+    "reason": "Убрана ложная точность: из «конец 1850-х» нельзя делать точный 1850 год.",
+    "sources": [
+      "https://ru.wikipedia.org/wiki/Дом_Петрова_(Москва)"
+    ]
+  },
+  {
+    "id": "wd-q55657993",
+    "action": "update",
+    "fields": {
+      "name": "Большой театр после перестройки 1856 года",
+      "dateLabel": "1856 · открытие после восстановления",
+      "dateBasis": "Восстановление после пожара 1853 года существенно изменило архитектуру здания. Это отдельное состояние того же театра, открытого ранее в 1825 году.",
+      "description": "После пожара 1853 года Большой театр восстановил архитектор Альберт Кавос. В 1856 году театр открылся вновь, получив облик, близкий к современному.",
+      "dateReviewStatus": "reviewed-source",
+      "dateNeedsReview": false
+    },
+    "reason": "Объяснено, почему один театр появляется в двух эпохах: речь об открытии 1825 года и существенном восстановлении 1856 года.",
+    "sources": [
+      "https://ru.wikipedia.org/wiki/Здание_Большого_театра"
+    ]
+  }
+]

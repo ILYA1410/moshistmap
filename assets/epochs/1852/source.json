@@ -1,0 +1,84 @@
+{
+  "id": "1852",
+  "year": 1852,
+  "title": "Карта Москвы 1852 года.jpg",
+  "pageid": 12430900,
+  "source": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%B0%D1%80%D1%82%D0%B0_%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D1%8B_1852_%D0%B3%D0%BE%D0%B4%D0%B0.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8d/%D0%9A%D0%B0%D1%80%D1%82%D0%B0_%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D1%8B_1852_%D0%B3%D0%BE%D0%B4%D0%B0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "width": 8575,
+  "height": 7747,
+  "bytes": 12124994,
+  "license": "Public domain",
+  "licenseUrl": "",
+  "creator": "\nState topographers, compiled by A. A. Khotev and published in 1852-1853",
+  "description": "Map of Moscow 1852 year",
+  "metadataDate": "1852",
+  "status": "prepared",
+  "sourceLabel": "План Москвы, А. Хотев, 1852 · Wikimedia Commons",
+  "pyramid": {
+    "width": 8575,
+    "height": 7401,
+    "maxLevel": 5,
+    "tileSize": 512,
+    "bounds": [
+      [
+        55.70520017857237,
+        37.51746842551524
+      ],
+      [
+        55.8078876380752,
+        37.72892675312095
+      ]
+    ],
+    "url": "assets/epochs/1852/tiles/{level}/{x}/{y}.webp"
+  },
+  "bounds": [
+    [
+      55.70520017857237,
+      37.51746842551524
+    ],
+    [
+      55.8078876380752,
+      37.72892675312095
+    ]
+  ],
+  "georeferencing": {
+    "method": "manual_affine",
+    "status": "approximate",
+    "note": "Привязка уточнена по Большому театру, Спасской и Кутафьей башням.",
+    "overviewSize": [
+      1400,
+      1265
+    ],
+    "controlPoints": [
+      [
+        670.8,
+        586.7,
+        55.76024,
+        37.61866,
+        "Большой театр"
+      ],
+      [
+        686.3,
+        684.5,
+        55.75254,
+        37.62155,
+        "Спасская башня"
+      ],
+      [
+        621,
+        685.5,
+        55.75263,
+        37.61208,
+        "Кутафья башня"
+      ]
+    ],
+    "controlPointResidualMetres": [
+      5.06153729959735e-09,
+      3.815890960254405e-09,
+      3.815890960254405e-09
+    ],
+    "accuracyWarning": "Fit residual is not absolute geographic accuracy; points were manually measured."
+  },
+  "tileCount": 356
+}

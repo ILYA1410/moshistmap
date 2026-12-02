@@ -1,0 +1,84 @@
+{
+  "id": "1836",
+  "year": 1836,
+  "title": "1836 map of Moscow.jpg",
+  "pageid": 92736447,
+  "source": "https://commons.wikimedia.org/wiki/File:1836_map_of_Moscow.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9b/1836_map_of_Moscow.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "width": 8898,
+  "height": 8046,
+  "bytes": 16330064,
+  "license": "Public domain",
+  "licenseUrl": "",
+  "creator": "Society for the Diffusion of Useful Knowledge (Great Britain)",
+  "description": "https://www.raremaps.com/gallery/detail/67125/moscow-sduk",
+  "metadataDate": "1836",
+  "status": "prepared",
+  "sourceLabel": "План Москвы, SDUK, 1836 · Wikimedia Commons",
+  "pyramid": {
+    "width": 6765,
+    "height": 8898,
+    "maxLevel": 5,
+    "tileSize": 512,
+    "bounds": [
+      [
+        55.684574775421694,
+        37.53390091773807
+      ],
+      [
+        55.813879167111494,
+        37.708550033454586
+      ]
+    ],
+    "url": "assets/epochs/1836/tiles/{level}/{x}/{y}.webp"
+  },
+  "bounds": [
+    [
+      55.684574775421694,
+      37.53390091773807
+    ],
+    [
+      55.813879167111494,
+      37.708550033454586
+    ]
+  ],
+  "georeferencing": {
+    "method": "manual_affine",
+    "status": "approximate",
+    "note": "Ручная привязка исторического плана; точность уточняется.",
+    "overviewSize": [
+      1400,
+      1266
+    ],
+    "controlPoints": [
+      [
+        695,
+        593,
+        55.75254,
+        37.62155,
+        "Спасская башня"
+      ],
+      [
+        175,
+        1067,
+        55.7261,
+        37.5566,
+        "Новодевичий монастырь"
+      ],
+      [
+        748,
+        332,
+        55.772,
+        37.6327,
+        "Сухарева башня"
+      ]
+    ],
+    "controlPointResidualMetres": [
+      2.6207646713362477e-09,
+      3.1990509716415966e-09,
+      2.3440831832550977e-09
+    ],
+    "accuracyWarning": "Fit residual is not absolute geographic accuracy; points were manually measured."
+  },
+  "tileCount": 344
+}

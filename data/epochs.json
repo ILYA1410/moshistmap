@@ -1,0 +1,580 @@
+[
+  {
+    "id": "1556",
+    "year": 1556,
+    "name": "Ранняя Москва",
+    "period": "1147—1599",
+    "from": 1147,
+    "to": 1599,
+    "description": "Древние монастыри, соборы и крепостные стены",
+    "pyramid": {
+      "width": 11576,
+      "height": 8272,
+      "maxLevel": 5,
+      "tileSize": 512,
+      "bounds": [
+        [
+          55.74530953295779,
+          37.60863754387408
+        ],
+        [
+          55.75484367958411,
+          37.632353770434285
+        ]
+      ],
+      "url": "assets/epochs/1556/tiles/{level}/{x}/{y}.webp?v=20261120"
+    },
+    "bounds": [
+      [
+        55.74530953295779,
+        37.60863754387408
+      ],
+      [
+        55.75484367958411,
+        37.632353770434285
+      ]
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Moscow_1556.jpg",
+    "sourceLabel": "План Москвы Герберштейна, 1556 · Wikimedia Commons",
+    "license": "Public domain",
+    "note": "Перспективный старинный план: географическая привязка условная."
+  },
+  {
+    "id": "1610",
+    "year": 1610,
+    "name": "Смутное время",
+    "period": "1600—1699",
+    "from": 1600,
+    "to": 1699,
+    "description": "Москва XVII века: узорочье, храмы и палаты",
+    "pyramid": {
+      "width": 4692,
+      "height": 5636,
+      "maxLevel": 4,
+      "tileSize": 512,
+      "bounds": [
+        [
+          55.7270500043174,
+          37.58315480659949
+        ],
+        [
+          55.779146606504625,
+          37.66020937850965
+        ]
+      ],
+      "url": "assets/epochs/1610/tiles/{level}/{x}/{y}.webp?v=20261119-2"
+    },
+    "bounds": [
+      [
+        55.7270500043174,
+        37.58315480659949
+      ],
+      [
+        55.779146606504625,
+        37.66020937850965
+      ]
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Sigismund%27s_plan_of_Moscow_1610.jpg",
+    "sourceLabel": "Сигизмундов план Москвы, 1610 · Wikimedia Commons",
+    "license": "Public domain",
+    "note": "Перспективный старинный план: географическая привязка условная."
+  },
+  {
+    "id": "1739",
+    "year": 1739,
+    "name": "Петровское наследие",
+    "period": "1700—1749",
+    "from": 1700,
+    "to": 1749,
+    "description": "Барокко и преобразования начала XVIII века",
+    "pyramid": {
+      "width": 8700,
+      "height": 8335,
+      "maxLevel": 5,
+      "tileSize": 512,
+      "bounds": [
+        [
+          55.70041087359414,
+          37.52358009867754
+        ],
+        [
+          55.81561941507851,
+          37.73731234501524
+        ]
+      ],
+      "url": "assets/epochs/1739/tiles/{level}/{x}/{y}.webp?v=20261119-2"
+    },
+    "bounds": [
+      [
+        55.70041087359414,
+        37.52358009867754
+      ],
+      [
+        55.81561941507851,
+        37.73731234501524
+      ]
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Michurin_map_of_Moscow,_1739_(cleaned).jpg",
+    "sourceLabel": "План Ивана Мичурина, 1739 · Wikimedia Commons",
+    "license": "Public domain",
+    "note": ""
+  },
+  {
+    "id": "1789",
+    "year": 1789,
+    "name": "Екатерининская Москва",
+    "period": "1750—1789",
+    "from": 1750,
+    "to": 1789,
+    "description": "Городские усадьбы, дворцы и классицизм",
+    "pyramid": {
+      "width": 4141,
+      "height": 6242,
+      "maxLevel": 4,
+      "tileSize": 512,
+      "bounds": [
+        [
+          55.64721042123407,
+          37.53466435169124
+        ],
+        [
+          55.82641549709463,
+          37.74578438596729
+        ]
+      ],
+      "url": "assets/epochs/1789/tiles/{level}/{x}/{y}.webp?v=20261119-2"
+    },
+    "bounds": [
+      [
+        55.64721042123407,
+        37.53466435169124
+      ],
+      [
+        55.82641549709463,
+        37.74578438596729
+      ]
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:1789_map_of_Moscow_by_Ivan_Marchenkov.jpg",
+    "sourceLabel": "План Москвы Ивана Марченкова, 1789 · Wikimedia Commons",
+    "license": "Public domain",
+    "note": ""
+  },
+  {
+    "id": "1818",
+    "year": 1818,
+    "name": "Отечественная война",
+    "period": "1790—1819",
+    "from": 1790,
+    "to": 1819,
+    "description": "Архитектура рубежа веков и возрождение города",
+    "pyramid": {
+      "width": 31729,
+      "height": 30249,
+      "maxLevel": 6,
+      "tileSize": 512,
+      "bounds": [
+        [
+          55.69483675704752,
+          37.51556575998738
+        ],
+        [
+          55.81921088874567,
+          37.74741434005226
+        ]
+      ],
+      "url": "assets/epochs/1818/tiles/{level}/{x}/{y}.webp?v=20261119-2"
+    },
+    "bounds": [
+      [
+        55.69483675704752,
+        37.51556575998738
+      ],
+      [
+        55.81921088874567,
+        37.74741434005226
+      ]
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:1818_moscow-cheliev.jpg",
+    "sourceLabel": "Прожектированный план Москвы Егора Челиева, 1818 · Wikimedia Commons",
+    "license": "Public domain",
+    "note": "Проект восстановления Москвы после пожара 1812 года.",
+    "kicker": "ПРОЕКТНЫЙ ПЛАН МОСКВЫ"
+  },
+  {
+    "id": "1836",
+    "year": 1836,
+    "name": "Пушкинская Москва",
+    "period": "1820—1844",
+    "from": 1820,
+    "to": 1844,
+    "description": "Театры, особняки и новая городская жизнь",
+    "pyramid": {
+      "width": 6765,
+      "height": 8898,
+      "maxLevel": 5,
+      "tileSize": 512,
+      "bounds": [
+        [
+          55.684574775421694,
+          37.53390091773807
+        ],
+        [
+          55.813879167111494,
+          37.708550033454586
+        ]
+      ],
+      "url": "assets/epochs/1836/tiles/{level}/{x}/{y}.webp"
+    },
+    "bounds": [
+      [
+        55.684574775421694,
+        37.53390091773807
+      ],
+      [
+        55.813879167111494,
+        37.708550033454586
+      ]
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:1836_map_of_Moscow.jpg",
+    "sourceLabel": "План Москвы, SDUK, 1836 · Wikimedia Commons",
+    "license": "Public domain",
+    "note": ""
+  },
+  {
+    "id": "1852",
+    "year": 1852,
+    "name": "Середина XIX века",
+    "period": "1845—1870",
+    "from": 1845,
+    "to": 1870,
+    "description": "Дворцы, храмы и первые городские реформы",
+    "pyramid": {
+      "width": 8575,
+      "height": 7401,
+      "maxLevel": 5,
+      "tileSize": 512,
+      "bounds": [
+        [
+          55.70520017857237,
+          37.51746842551524
+        ],
+        [
+          55.8078876380752,
+          37.72892675312095
+        ]
+      ],
+      "url": "assets/epochs/1852/tiles/{level}/{x}/{y}.webp"
+    },
+    "bounds": [
+      [
+        55.70520017857237,
+        37.51746842551524
+      ],
+      [
+        55.8078876380752,
+        37.72892675312095
+      ]
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%B0%D1%80%D1%82%D0%B0_%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D1%8B_1852_%D0%B3%D0%BE%D0%B4%D0%B0.jpg",
+    "sourceLabel": "План Москвы, А. Хотев, 1852 · Wikimedia Commons",
+    "license": "Public domain",
+    "note": ""
+  },
+  {
+    "id": "1888",
+    "year": 1888,
+    "name": "Купеческая Москва",
+    "period": "1871—1899",
+    "from": 1871,
+    "to": 1899,
+    "description": "Музеи, торговые ряды и большие вокзалы",
+    "pyramid": {
+      "width": 28814,
+      "height": 30000,
+      "maxLevel": 6,
+      "tileSize": 512,
+      "bounds": [
+        [
+          55.67069108744251,
+          37.490106266661776
+        ],
+        [
+          55.843329655992655,
+          37.784778894821294
+        ]
+      ],
+      "url": "assets/epochs/1888/tiles/{level}/{x}/{y}.webp"
+    },
+    "bounds": [
+      [
+        55.67069108744251,
+        37.490106266661776
+      ],
+      [
+        55.843329655992655,
+        37.784778894821294
+      ]
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Leveling_plan_of_Moscow,_1888.jpg",
+    "sourceLabel": "Нивелирный план Москвы, 1888 · Wikimedia Commons",
+    "license": "Public domain",
+    "note": ""
+  },
+  {
+    "id": "1915",
+    "year": 1915,
+    "name": "Серебряный век",
+    "period": "1900—1917",
+    "from": 1900,
+    "to": 1917,
+    "description": "Московский модерн и новые культурные пространства",
+    "pyramid": {
+      "width": 6904,
+      "height": 10375,
+      "maxLevel": 5,
+      "tileSize": 512,
+      "bounds": [
+        [
+          55.68144225435402,
+          37.523576803802506
+        ],
+        [
+          55.86006391769038,
+          37.73487209281703
+        ]
+      ],
+      "url": "assets/epochs/1915/tiles/{level}/{x}/{y}.webp"
+    },
+    "bounds": [
+      [
+        55.68144225435402,
+        37.523576803802506
+      ],
+      [
+        55.86006391769038,
+        37.73487209281703
+      ]
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:1915_Suvorin_map_of_Moscow.jpg",
+    "sourceLabel": "План Москвы, издание Суворина, 1915 · Wikimedia Commons",
+    "license": "Public domain",
+    "note": ""
+  },
+  {
+    "id": "1929",
+    "year": 1929,
+    "name": "Город конструктивизма",
+    "period": "1918—1934",
+    "from": 1918,
+    "to": 1934,
+    "description": "Архитектурный эксперимент и общественные здания",
+    "pyramid": {
+      "width": 14400,
+      "height": 14400,
+      "maxLevel": 5,
+      "tileSize": 512,
+      "bounds": [
+        [
+          55.692168068948185,
+          37.502516477629996
+        ],
+        [
+          55.83290298599369,
+          37.75265704797998
+        ]
+      ],
+      "url": "assets/epochs/1929/tiles/{level}/{x}/{y}.webp?v=20261119-2"
+    },
+    "bounds": [
+      [
+        55.692168068948185,
+        37.502516477629996
+      ],
+      [
+        55.83290298599369,
+        37.75265704797998
+      ]
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:1929_moskwa_w_planakh.jpg",
+    "sourceLabel": "Москва в планах, 1929 · Wikimedia Commons",
+    "license": "Public domain",
+    "note": ""
+  },
+  {
+    "id": "1935",
+    "year": 1935,
+    "name": "Генеральный план",
+    "period": "1935—1945",
+    "from": 1935,
+    "to": 1945,
+    "description": "Метро, памятники и перестройка столицы",
+    "pyramid": {
+      "width": 3900,
+      "height": 4281,
+      "maxLevel": 4,
+      "tileSize": 512,
+      "bounds": [
+        [
+          55.577572300000014,
+          37.3668319
+        ],
+        [
+          55.907269599999985,
+          37.8917969
+        ]
+      ],
+      "url": "assets/epochs/1935/tiles/{level}/{x}/{y}.webp"
+    },
+    "bounds": [
+      [
+        55.577572300000014,
+        37.3668319
+      ],
+      [
+        55.907269599999985,
+        37.8917969
+      ]
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Moscow_General_plan_1935.jpg",
+    "sourceLabel": "Генеральный план реконструкции Москвы, 1935 · Wikimedia Commons",
+    "license": "Public domain",
+    "note": "План 1935 года показывает в том числе намеченные изменения города.",
+    "kicker": "ГЕНЕРАЛЬНЫЙ ПЛАН РЕКОНСТРУКЦИИ"
+  },
+  {
+    "id": "1957",
+    "year": 1952,
+    "name": "Послевоенная столица",
+    "period": "1946—1965",
+    "from": 1946,
+    "to": 1965,
+    "description": "Высотки, университет и большие ансамбли",
+    "pyramid": {
+      "width": 13312,
+      "height": 13312,
+      "maxLevel": 5,
+      "tileSize": 512,
+      "bounds": [
+        [
+          55.57213384241379,
+          37.33154296875
+        ],
+        [
+          55.893796284148955,
+          37.902832031249986
+        ]
+      ],
+      "url": "assets/epochs/1957/tiles/{level}/{x}/{y}.webp?v=20261119-2"
+    },
+    "bounds": [
+      [
+        55.57213384241379,
+        37.33154296875
+      ],
+      [
+        55.893796284148955,
+        37.902832031249986
+      ]
+    ],
+    "source": "https://etomesto.com/map-moscow_1951/",
+    "sourceLabel": "План Москвы и окрестностей Мосгоргеотреста, 1951–1952 · Это Место",
+    "license": "Etomesto: noncommercial distribution with attribution; underlying-image rights not warranted",
+    "mapLabel": "План Москвы, 1952",
+    "attributionUrl": "https://etomesto.com/",
+    "note": ""
+  },
+  {
+    "id": "1974",
+    "year": 1974,
+    "name": "Город новых районов",
+    "period": "1966—1978",
+    "from": 1966,
+    "to": 1978,
+    "description": "Телебашня, музеи и архитектура модернизма",
+    "pyramid": {
+      "width": 10517,
+      "height": 13321,
+      "maxLevel": 5,
+      "tileSize": 512,
+      "bounds": [
+        [
+          55.5626996,
+          37.3526674
+        ],
+        [
+          55.9219159,
+          37.8589064
+        ]
+      ],
+      "url": "assets/epochs/1974/tiles/{level}/{x}/{y}.webp"
+    },
+    "bounds": [
+      [
+        55.5626996,
+        37.3526674
+      ],
+      [
+        55.9219159,
+        37.8589064
+      ]
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Street_map_of_Moscow._2-74._LOC_75694097.jpg",
+    "sourceLabel": "Уличный план Москвы, 1974 · Wikimedia Commons",
+    "license": "Public domain",
+    "note": ""
+  },
+  {
+    "id": "1986",
+    "year": 1989,
+    "name": "Позднесоветская Москва",
+    "period": "1979—1991",
+    "from": 1979,
+    "to": 1991,
+    "description": "Олимпийское наследие и культурные центры",
+    "pyramid": {
+      "width": 12000,
+      "height": 16034,
+      "maxLevel": 5,
+      "tileSize": 512,
+      "bounds": [
+        [
+          55.535968420279,
+          37.356949333333
+        ],
+        [
+          55.923436265296,
+          37.871933333333
+        ]
+      ],
+      "url": "assets/epochs/1986/tiles/{level}/{x}/{y}.webp?v=20261119-2"
+    },
+    "bounds": [
+      [
+        55.535968420279,
+        37.356949333333
+      ],
+      [
+        55.923436265296,
+        37.871933333333
+      ]
+    ],
+    "source": "https://etomesto.com/map-moscow_1989/",
+    "sourceLabel": "Москва. План города, 1989 · Это Место",
+    "license": "Etomesto: noncommercial distribution with attribution; underlying-image rights not warranted",
+    "mapLabel": "План Москвы, 1989",
+    "attributionUrl": "https://etomesto.com/",
+    "note": ""
+  },
+  {
+    "id": "2026",
+    "year": 2026,
+    "name": "Современная Москва",
+    "period": "1992—2026",
+    "from": 1992,
+    "to": 2026,
+    "description": "Небоскрёбы, парки и новые места притяжения",
+    "source": "https://www.openstreetmap.org/copyright",
+    "sourceLabel": "Современная подложка · © OpenStreetMap contributors",
+    "license": "ODbL"
+  }
+]

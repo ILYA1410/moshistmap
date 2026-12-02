@@ -1,0 +1,110 @@
+{
+  "id": "1739",
+  "year": 1739,
+  "title": "Michurin map of Moscow, 1739 (cleaned).jpg",
+  "pageid": 65105378,
+  "source": "https://commons.wikimedia.org/wiki/File:Michurin_map_of_Moscow,_1739_(cleaned).jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/29/Michurin_map_of_Moscow%2C_1739_%28cleaned%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "width": 8700,
+  "height": 8300,
+  "bytes": 31325780,
+  "license": "Public domain",
+  "licenseUrl": "",
+  "creator": "Ivan Fyodorovich Michurin",
+  "description": "План императорского столичнаго города Москвы, сочиненной под смотрением архитектора Ивана Мичурина в 1739 году",
+  "metadataDate": "1739",
+  "status": "prepared",
+  "sourceLabel": "План Ивана Мичурина, 1739 · Wikimedia Commons",
+  "pyramid": {
+    "width": 8700,
+    "height": 8335,
+    "maxLevel": 5,
+    "tileSize": 512,
+    "bounds": [
+      [
+        55.70041087359414,
+        37.52358009867754
+      ],
+      [
+        55.81561941507851,
+        37.73731234501524
+      ]
+    ],
+    "url": "assets/epochs/1739/tiles/{level}/{x}/{y}.webp?v=20261119-2"
+  },
+  "bounds": [
+    [
+      55.70041087359414,
+      37.52358009867754
+    ],
+    [
+      55.81561941507851,
+      37.73731234501524
+    ]
+  ],
+  "georeferencing": {
+    "method": "manual_similarity",
+    "status": "approximate",
+    "overviewSize": [
+      1400,
+      1336
+    ],
+    "controlPoints": [
+      [
+        615,
+        698,
+        55.75595,
+        37.61773,
+        "Угловая Арсенальная башня"
+      ],
+      [
+        583,
+        785,
+        55.74891,
+        37.61254,
+        "Водовзводная башня"
+      ],
+      [
+        653,
+        771,
+        55.749742,
+        37.623239,
+        "Беклемишевская башня"
+      ],
+      [
+        644,
+        735,
+        55.75254,
+        37.62155,
+        "Спасская башня"
+      ]
+    ],
+    "controlPointResidualMetres": [
+      8.5,
+      10.8,
+      21.0,
+      26.4
+    ],
+    "independentCheckPoints": [
+      {
+        "name": "Колокольня Ивана Великого",
+        "overviewPixel": [
+          625,
+          755
+        ],
+        "errorMetres": 20.1
+      },
+      {
+        "name": "Троицкая башня",
+        "overviewPixel": [
+          599,
+          730
+        ],
+        "errorMetres": 56.0
+      }
+    ],
+    "accuracyWarning": "Kremlin controls and independent features constrain local alignment; historical drawing distortions remain outside this area.",
+    "note": "Привязка уточнена по углам Кремля и Спасской башне. Поворот и единый масштаб без аффинного среза."
+  },
+  "tileCount": 409
+}

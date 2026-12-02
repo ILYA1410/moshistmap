@@ -1,0 +1,51 @@
+{
+  "id": "1974",
+  "year": 1974,
+  "title": "Street map of Moscow. 2-74. LOC 75694097.jpg",
+  "pageid": 68935003,
+  "source": "https://commons.wikimedia.org/wiki/File:Street_map_of_Moscow._2-74._LOC_75694097.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/57/Street_map_of_Moscow._2-74._LOC_75694097.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "width": 10517,
+  "height": 13321,
+  "bytes": 19967430,
+  "license": "Public domain",
+  "licenseUrl": "",
+  "creator": "\nUnited States. Central Intelligence Agency",
+  "description": "Scale 1:35,000. Wall map. \"501868.\" Index on verso. Available also through the Library of Congress Web site as a raster image. AACR2",
+  "metadataDate": "1974",
+  "status": "prepared",
+  "sourceLabel": "Уличный план Москвы, 1974 · Wikimedia Commons",
+  "pyramid": {
+    "width": 10517,
+    "height": 13321,
+    "maxLevel": 5,
+    "tileSize": 512,
+    "bounds": [
+      [
+        55.5626996,
+        37.3526674
+      ],
+      [
+        55.9219159,
+        37.8589064
+      ]
+    ],
+    "url": "assets/epochs/1974/tiles/{level}/{x}/{y}.webp"
+  },
+  "bounds": [
+    [
+      55.5626996,
+      37.3526674
+    ],
+    [
+      55.9219159,
+      37.8589064
+    ]
+  ],
+  "georeferencing": {
+    "method": "published_extent",
+    "status": "approximate",
+    "note": "Ручная привязка исторического плана; точность уточняется."
+  },
+  "tileCount": 780
+}

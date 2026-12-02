@@ -1,0 +1,51 @@
+{
+  "id": "1935",
+  "year": 1935,
+  "title": "Moscow General plan 1935.jpg",
+  "pageid": 17458605,
+  "source": "https://commons.wikimedia.org/wiki/File:Moscow_General_plan_1935.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Moscow_General_plan_1935.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "width": 3900,
+  "height": 4281,
+  "bytes": 2900844,
+  "license": "Public domain",
+  "licenseUrl": "",
+  "creator": "\nАрхитекторы В. Н. Семёнов и С. Е. Чернышёв. Утверждён 10 июля 1935 года постановлением ЦК ВКП(б) и СНК СССР.",
+  "description": "Moscow General plan, 1935",
+  "metadataDate": "1935",
+  "status": "prepared",
+  "sourceLabel": "Генеральный план реконструкции Москвы, 1935 · Wikimedia Commons",
+  "pyramid": {
+    "width": 3900,
+    "height": 4281,
+    "maxLevel": 4,
+    "tileSize": 512,
+    "bounds": [
+      [
+        55.577572300000014,
+        37.3668319
+      ],
+      [
+        55.907269599999985,
+        37.8917969
+      ]
+    ],
+    "url": "assets/epochs/1935/tiles/{level}/{x}/{y}.webp"
+  },
+  "bounds": [
+    [
+      55.577572300000014,
+      37.3668319
+    ],
+    [
+      55.907269599999985,
+      37.8917969
+    ]
+  ],
+  "georeferencing": {
+    "method": "published_extent",
+    "status": "approximate",
+    "note": "Генеральный план реконструкции — проект развития города, а не топографическая съёмка."
+  },
+  "tileCount": 101
+}

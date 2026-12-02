@@ -1,0 +1,418 @@
+[
+  {
+    "id": "1957",
+    "year": 1952,
+    "title": "План Москвы и окрестностей Мосгоргеотреста, 1951–1952",
+    "source": "https://etomesto.com/map-moscow_1951/",
+    "sourceLabel": "План Москвы и окрестностей Мосгоргеотреста, 1951–1952 · Это Место",
+    "originalUrl": "https://etomesto.com/map/base/77/moskow-1951.sqlitedb",
+    "originalPath": ".local\\russian-map-research\\moscow-1952-georeferenced.jpg",
+    "width": 13312,
+    "height": 13312,
+    "license": "Etomesto: noncommercial distribution with attribution; underlying-image rights not warranted",
+    "licenseUrl": "https://etomesto.com/license.php",
+    "rights": {
+      "statement": "Некоммерческое распространение общедоступных геопривязанных файлов с активной ссылкой на Это Место (п. 3.1 публичной оферты). Не CC и не заявление об общественном достоянии.",
+      "termsUrl": "https://etomesto.com/license.php",
+      "termsSnapshot": ".local/russian-map-research/license.html",
+      "termsExcerpt": ".local/russian-map-research/license-excerpts.txt",
+      "underlyingImageCaveat": "Пункт 1.3: сайт не гарантирует истечение авторских прав на исходные изображения, включая советские карты. Разрешение сайта относится к его материалам/привязке; сторонние права не объявляются прекращёнными.",
+      "attributionHtml": "Карта и привязка: <a href=\"https://etomesto.com/\">Это Место</a>",
+      "commercialUseAuthorized": false
+    },
+    "language": "ru",
+    "creator": "Мосгоргеотрест",
+    "description": "Русскоязычный исторический план. Геопривязка проекта «Это Место».",
+    "providerGeoreferencing": {
+      "bounds": [
+        [
+          55.57213384241379,
+          37.33154296875
+        ],
+        [
+          55.893796284148955,
+          37.902832031249986
+        ]
+      ],
+      "size": [
+        13312,
+        13312
+      ],
+      "originalPath": ".local\\russian-map-research\\moscow-1952-georeferenced.jpg",
+      "tileCoordinates": {
+        "webZoom": 15,
+        "locusZ": 2,
+        "x": [
+          19782,
+          19833
+        ],
+        "y": [
+          10221,
+          10272
+        ]
+      },
+      "verification": {
+        "method": "independent_native_pixel_building_checks",
+        "controlPoints": [
+          {
+            "name": "Спасская башня",
+            "nativePixel": [
+              6755,
+              5859
+            ],
+            "coordinates": [
+              55.752556,
+              37.621417
+            ],
+            "residualMetres": 1.4,
+            "featureIdentification": "Сохранившийся контур здания на плане; независимая ручная проверка опубликованной геопривязки."
+          },
+          {
+            "name": "Северный речной вокзал, центр главного корпуса",
+            "nativePixel": [
+              3163.5,
+              1775.5
+            ],
+            "coordinates": [
+              55.8510917,
+              37.4669278
+            ],
+            "residualMetres": 24.1,
+            "featureIdentification": "Сохранившийся контур здания на плане; независимая ручная проверка опубликованной геопривязки."
+          },
+          {
+            "name": "Кусково, дворец у пруда",
+            "nativePixel": [
+              11095,
+              6576
+            ],
+            "coordinates": [
+              55.73528111,
+              37.80749
+            ],
+            "residualMetres": 13.7,
+            "featureIdentification": "Сохранившийся контур здания на плане; независимая ручная проверка опубликованной геопривязки."
+          },
+          {
+            "name": "Церковь Вознесения в Коломенском",
+            "nativePixel": [
+              7907,
+              9392
+            ],
+            "coordinates": [
+              55.66722,
+              37.67083
+            ],
+            "residualMetres": 10.4,
+            "featureIdentification": "Сохранившийся контур здания на плане; независимая ручная проверка опубликованной геопривязки."
+          }
+        ],
+        "rmsMetres": 14.8,
+        "warning": "Проверки отдельных зданий; ручное считывание около5–15м. Не оценка точности каждого квартала.",
+        "coordinatesSnapshot": ".local/russian-map-research/1952-gcp-coordinates.json",
+        "preview": ".local/russian-map-research/1952-qa-native.jpg"
+      }
+    },
+    "pyramid": {
+      "width": 13312,
+      "height": 13312,
+      "maxLevel": 5,
+      "tileSize": 512,
+      "bounds": [
+        [
+          55.57213384241379,
+          37.33154296875
+        ],
+        [
+          55.893796284148955,
+          37.902832031249986
+        ]
+      ],
+      "url": "assets/epochs/1957/tiles/{level}/{x}/{y}.webp"
+    },
+    "bounds": [
+      [
+        55.57213384241379,
+        37.33154296875
+      ],
+      [
+        55.893796284148955,
+        37.902832031249986
+      ]
+    ],
+    "georeferencing": {
+      "method": "provider_published_mercator",
+      "status": "approximate",
+      "note": "Геопривязка «Это Место» сохранена из общедоступного файла; ручной поворот или масштабирование не добавлялись. Исторический план может содержать локальные искажения.",
+      "verification": {
+        "method": "independent_native_pixel_building_checks",
+        "controlPoints": [
+          {
+            "name": "Спасская башня",
+            "nativePixel": [
+              6755,
+              5859
+            ],
+            "coordinates": [
+              55.752556,
+              37.621417
+            ],
+            "residualMetres": 1.4,
+            "featureIdentification": "Сохранившийся контур здания на плане; независимая ручная проверка опубликованной геопривязки."
+          },
+          {
+            "name": "Северный речной вокзал, центр главного корпуса",
+            "nativePixel": [
+              3163.5,
+              1775.5
+            ],
+            "coordinates": [
+              55.8510917,
+              37.4669278
+            ],
+            "residualMetres": 24.1,
+            "featureIdentification": "Сохранившийся контур здания на плане; независимая ручная проверка опубликованной геопривязки."
+          },
+          {
+            "name": "Кусково, дворец у пруда",
+            "nativePixel": [
+              11095,
+              6576
+            ],
+            "coordinates": [
+              55.73528111,
+              37.80749
+            ],
+            "residualMetres": 13.7,
+            "featureIdentification": "Сохранившийся контур здания на плане; независимая ручная проверка опубликованной геопривязки."
+          },
+          {
+            "name": "Церковь Вознесения в Коломенском",
+            "nativePixel": [
+              7907,
+              9392
+            ],
+            "coordinates": [
+              55.66722,
+              37.67083
+            ],
+            "residualMetres": 10.4,
+            "featureIdentification": "Сохранившийся контур здания на плане; независимая ручная проверка опубликованной геопривязки."
+          }
+        ],
+        "rmsMetres": 14.8,
+        "warning": "Проверки отдельных зданий; ручное считывание около5–15м. Не оценка точности каждого квартала.",
+        "coordinatesSnapshot": ".local/russian-map-research/1952-gcp-coordinates.json",
+        "preview": ".local/russian-map-research/1952-qa-native.jpg"
+      }
+    },
+    "tileCount": 915,
+    "status": "prepared"
+  },
+  {
+    "id": "1986",
+    "year": 1989,
+    "title": "Москва. План города, 1989",
+    "source": "https://etomesto.com/map-moscow_1989/",
+    "sourceLabel": "Москва. План города, 1989 · Это Место",
+    "originalUrl": "https://etomesto.com/ozi1000.php",
+    "originalPath": ".local\\russian-map-research\\moscow-1989-georeferenced.jpg",
+    "width": 12000,
+    "height": 16034,
+    "license": "Etomesto: noncommercial distribution with attribution; underlying-image rights not warranted",
+    "licenseUrl": "https://etomesto.com/license.php",
+    "rights": {
+      "statement": "Некоммерческое распространение общедоступных геопривязанных файлов с активной ссылкой на Это Место (п. 3.1 публичной оферты). Не CC и не заявление об общественном достоянии.",
+      "termsUrl": "https://etomesto.com/license.php",
+      "termsSnapshot": ".local/russian-map-research/license.html",
+      "termsExcerpt": ".local/russian-map-research/license-excerpts.txt",
+      "underlyingImageCaveat": "Пункт 1.3: сайт не гарантирует истечение авторских прав на исходные изображения, включая советские карты. Разрешение сайта относится к его материалам/привязке; сторонние права не объявляются прекращёнными.",
+      "attributionHtml": "Карта и привязка: <a href=\"https://etomesto.com/\">Это Место</a>",
+      "commercialUseAuthorized": false
+    },
+    "language": "ru",
+    "creator": "Производственное картосоставительское объединение «Картография», ГУГК СССР",
+    "description": "Русскоязычный исторический план. Геопривязка проекта «Это Место».",
+    "providerGeoreferencing": {
+      "bounds": [
+        [
+          55.535968420279,
+          37.356949333333
+        ],
+        [
+          55.923436265296,
+          37.871933333333
+        ]
+      ],
+      "size": [
+        12000,
+        16034
+      ],
+      "originalPath": ".local\\russian-map-research\\moscow-1989-georeferenced.jpg",
+      "exportCount": 192,
+      "manifest": ".local/russian-map-research/1989-export-manifest.json",
+      "verification": {
+        "method": "independent_native_pixel_bridge_checks",
+        "controlPoints": [
+          {
+            "name": "Ленинградский мост через канал имени Москвы",
+            "nativePixel": [
+              2297.8,
+              2088.5
+            ],
+            "coordinates": [
+              55.87333,
+              37.45528
+            ],
+            "residualMetres": 23.8,
+            "featureIdentification": "Середина обозначенного на плане дорожного пересечения с водой; сравнение с координатой статьи. Картографическое обобщение и определение центра моста влияют на невязку."
+          },
+          {
+            "name": "Большой Каменный мост",
+            "nativePixel": [
+              5954.2,
+              7334.6
+            ],
+            "coordinates": [
+              55.74667,
+              37.61222
+            ],
+            "residualMetres": 16.0,
+            "featureIdentification": "Середина обозначенного на плане дорожного пересечения с водой; сравнение с координатой статьи. Картографическое обобщение и определение центра моста влияют на невязку."
+          },
+          {
+            "name": "Нагатинский метромост",
+            "nativePixel": [
+              7184.6,
+              9861.8
+            ],
+            "coordinates": [
+              55.68639,
+              37.66528
+            ],
+            "residualMetres": 90.5,
+            "featureIdentification": "Середина обозначенного на плане дорожного пересечения с водой; сравнение с координатой статьи. Картографическое обобщение и определение центра моста влияют на невязку."
+          },
+          {
+            "name": "Бесединские мосты, пересечение МКАД с Москвой-рекой",
+            "nativePixel": [
+              10158.1,
+              12446.3
+            ],
+            "coordinates": [
+              55.62333,
+              37.79306
+            ],
+            "residualMetres": 38.2,
+            "featureIdentification": "Середина обозначенного на плане дорожного пересечения с водой; сравнение с координатой статьи. Картографическое обобщение и определение центра моста влияют на невязку."
+          }
+        ],
+        "rmsMetres": 51.2,
+        "warning": "Четыре контрольных мостовых перехода: северо-запад, центр и юго-восток. Проверка опубликованной привязки без её изменения. Обобщённый городской план1:38000; отдельные значки достопримечательностей художником смещены.",
+        "coordinatesSnapshots": [
+          ".local/russian-map-research/1989-bridge-coordinates.json",
+          ".local/russian-map-research/1989-leningrad-coordinate.json"
+        ],
+        "preview": ".local/russian-map-research/1989-qa-bridges.jpg"
+      }
+    },
+    "pyramid": {
+      "width": 12000,
+      "height": 16034,
+      "maxLevel": 5,
+      "tileSize": 512,
+      "bounds": [
+        [
+          55.535968420279,
+          37.356949333333
+        ],
+        [
+          55.923436265296,
+          37.871933333333
+        ]
+      ],
+      "url": "assets/epochs/1986/tiles/{level}/{x}/{y}.webp"
+    },
+    "bounds": [
+      [
+        55.535968420279,
+        37.356949333333
+      ],
+      [
+        55.923436265296,
+        37.871933333333
+      ]
+    ],
+    "georeferencing": {
+      "method": "provider_published_mercator",
+      "status": "approximate",
+      "note": "Геопривязка «Это Место» сохранена из общедоступного файла; ручной поворот или масштабирование не добавлялись. Исторический план может содержать локальные искажения.",
+      "verification": {
+        "method": "independent_native_pixel_bridge_checks",
+        "controlPoints": [
+          {
+            "name": "Ленинградский мост через канал имени Москвы",
+            "nativePixel": [
+              2297.8,
+              2088.5
+            ],
+            "coordinates": [
+              55.87333,
+              37.45528
+            ],
+            "residualMetres": 23.8,
+            "featureIdentification": "Середина обозначенного на плане дорожного пересечения с водой; сравнение с координатой статьи. Картографическое обобщение и определение центра моста влияют на невязку."
+          },
+          {
+            "name": "Большой Каменный мост",
+            "nativePixel": [
+              5954.2,
+              7334.6
+            ],
+            "coordinates": [
+              55.74667,
+              37.61222
+            ],
+            "residualMetres": 16.0,
+            "featureIdentification": "Середина обозначенного на плане дорожного пересечения с водой; сравнение с координатой статьи. Картографическое обобщение и определение центра моста влияют на невязку."
+          },
+          {
+            "name": "Нагатинский метромост",
+            "nativePixel": [
+              7184.6,
+              9861.8
+            ],
+            "coordinates": [
+              55.68639,
+              37.66528
+            ],
+            "residualMetres": 90.5,
+            "featureIdentification": "Середина обозначенного на плане дорожного пересечения с водой; сравнение с координатой статьи. Картографическое обобщение и определение центра моста влияют на невязку."
+          },
+          {
+            "name": "Бесединские мосты, пересечение МКАД с Москвой-рекой",
+            "nativePixel": [
+              10158.1,
+              12446.3
+            ],
+            "coordinates": [
+              55.62333,
+              37.79306
+            ],
+            "residualMetres": 38.2,
+            "featureIdentification": "Середина обозначенного на плане дорожного пересечения с водой; сравнение с координатой статьи. Картографическое обобщение и определение центра моста влияют на невязку."
+          }
+        ],
+        "rmsMetres": 51.2,
+        "warning": "Четыре контрольных мостовых перехода: северо-запад, центр и юго-восток. Проверка опубликованной привязки без её изменения. Обобщённый городской план1:38000; отдельные значки достопримечательностей художником смещены.",
+        "coordinatesSnapshots": [
+          ".local/russian-map-research/1989-bridge-coordinates.json",
+          ".local/russian-map-research/1989-leningrad-coordinate.json"
+        ],
+        "preview": ".local/russian-map-research/1989-qa-bridges.jpg"
+      }
+    },
+    "tileCount": 1025,
+    "status": "prepared"
+  }
+]
