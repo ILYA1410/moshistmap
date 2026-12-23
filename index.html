@@ -9,7 +9,7 @@
   <link rel="icon" type="image/png" href="logo.png">
   <link rel="apple-touch-icon" href="logo.png">
   <link rel="stylesheet" href="assets/vendor/leaflet.css">
-  <link rel="stylesheet" href="style.css?v=excursions-1">
+  <link rel="stylesheet" href="style.css?v=excursions-2">
   <script src="assets/vendor/leaflet.js" defer></script>
   <script src="assets/epochs/historic-layer.js?v=20261119" defer></script>
   <script src="atlas-shared.js?v=excursions-1" defer></script>
@@ -33,8 +33,14 @@
   <main class="map-shell">
     <div id="map" aria-label="Интерактивная карта Москвы"></div>
     <div class="map-heading"><span class="eyebrow" id="map-kicker">МОСКВА НА ПЛАНЕ ГОРОДА</span><div><span id="map-year">1852</span><span class="map-heading-rule"></span><p id="map-description"></p></div></div>
-    <div class="map-tools"><button id="home-map" title="Вернуться к центру Москвы" aria-label="Вернуться к центру Москвы">⌖</button><button id="zoom-in" aria-label="Приблизить карту">+</button><button id="zoom-out" aria-label="Отдалить карту">−</button></div>
-    <a class="excursion-sign" href="excursions.html"><span aria-hidden="true">↗</span> Маршруты экскурсий</a>
+    <div class="map-tools">
+      <a class="excursion-sign" href="excursions.html">
+        <img src="logo.png" width="42" height="42" alt="">
+        <span>Маршруты<br>экскурсий</span>
+        <span class="excursion-sign-arrow" aria-hidden="true">↗</span>
+      </a>
+      <div class="map-zoom"><button id="home-map" title="Вернуться к центру Москвы" aria-label="Вернуться к центру Москвы">⌖</button><button id="zoom-in" aria-label="Приблизить карту">+</button><button id="zoom-out" aria-label="Отдалить карту">−</button></div>
+    </div>
     <div class="map-status" id="map-status" role="status"></div>
     <div class="map-bottom"><div class="map-caption"><span class="status-dot"></span><span id="visible-count"></span></div><label class="opacity-control" id="opacity-control">Старинный план <input id="opacity" type="range" min="0" max="100" value="100" aria-label="Непрозрачность исторической карты"></label></div>
     <div class="map-source" id="map-source"></div>
