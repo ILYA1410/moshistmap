@@ -30,8 +30,18 @@ function renderSchools(){
   $('school-note').hidden=schools.length===1;
   $('school-note').textContent='У школ с несколькими корпусами отмечены отдельные здания.';
   const buckets=new Map();const detailed=map.getZoom()>=15;const bounds=map.getBounds().pad(.1);
-  for(const p of schools){if(!bounds.contains([p.lat,p.lng]))continue;const pos=map.project([p.lat,p.lng]);const key=detailed?p.id:`${Math.floor(pos.x/55)}:${Math.floor(pos.y/55)}`;if(!buckets.has(key))buckets.set(key,[]);buckets.get(key).push(p);}
-  for(const group of buckets.values()){if(group.length===1){const p=group[0];const m=L.marker([p.lat,p.lng],{icon:iconFor(p),title:p.name});m.on('add',()=>m.getElement()?.setAttribute('aria-label',p.name));m.bindTooltip(document.createTextNode(p.name));m.on('click',()=>openPlace(p));m.addTo(schoolLayer);}else{const lat=group.reduce((n,p)=>n+p.lat,0)/group.length,lng=group.reduce((n,p)=>n+p.lng,0)/group.length;const cluster=L.marker([lat,lng],{icon:L.divIcon({className:'school-cluster',html:String(group.length),iconSize:[30,30]}),title:`Школ в группе: ${group.length}`});cluster.on('add',()=>cluster.getElement()?.setAttribute('aria-label',`Школ в группе: ${group.length}`));cluster.on('click',()=>map.setView([lat,lng],map.getZoom()+2)).addTo(schoolLayer);}}
+  for(const p of schools){if(!bounds.contains([p.lat,p.lng]))continue;const pos=map.project([p.lat,p.lng]);const key=detailed||p.featured?p.id:`${Math.floor(pos.x/55)}:${Math.floor(pos.y/55)}`;if(!buckets.has(key))buckets.set(key,[]);buckets.get(key).push(p);}
+  for(const group of buckets.values()){if(group.length===1){const p=group[0];const m=L.marker([p.lat,p.lng],{icon:iconFor(p),title:p.name,zIndexOffset:p.featured?1000:0});m.on('add',()=>m.getElement()?.setAttribute('aria-label',p.name));m.bindTooltip(document.createTextNode(p.name),p.featured?{direction:'top'}:{});m.on('click',()=>openPlace(p));m.addTo(schoolLayer);}else{const lat=group.reduce((n,p)=>n+p.lat,0)/group.length,lng=group.reduce((n,p)=>n+p.lng,0)/group.length;const cluster=L.marker([lat,lng],{icon:L.divIcon({className:'school-cluster',html:String(group.length),iconSize:[30,30]}),title:`Школ в группе: ${group.length}`});cluster.on('add',()=>cluster.getElement()?.setAttribute('aria-label',`Школ в группе: ${group.length}`));cluster.on('click',()=>map.setView([lat,lng],map.getZoom()+2)).addTo(schoolLayer);}}
+}
+function updateSchoolLayer() {
+  if (!$('schools').checked) $('school-note').hidden = true;
+  if ($('schools').checked && schools.length === 1 && schools[0].featured) {
+    const school = schools[0];
+    closeMobilePanel();
+    map.invalidateSize({pan:false});
+    map.setView([school.lat, school.lng], Math.min(16, map.getMaxZoom()), {animate:false});
+  }
+  renderSchools();
 }
 function search(){
   const q=normalize($('search').value);$('clear-search').hidden=!q;$('results').hidden=!q;$('results').replaceChildren();if(!q)return;
@@ -65,7 +75,7 @@ async function main(){
     $('opacity').oninput=()=>overlay?.setOpacity(Number($('opacity').value)/100);
     $('zoom-in').onclick=()=>map.zoomIn();$('zoom-out').onclick=()=>map.zoomOut();$('home-map').onclick=()=>map.setView(centre,14);const updateZoomButtons=()=>{$('zoom-in').disabled=map.getZoom()>=map.getMaxZoom();$('zoom-out').disabled=map.getZoom()<=map.getMinZoom();};map.on('zoomend zoomlevelschange',updateZoomButtons);updateZoomButtons();
     $('search').addEventListener('input',search);$('search').addEventListener('keydown',ev=>{if(ev.key==='Escape'){$('results').hidden=true;}if(ev.key==='Enter')$('results').querySelector('button')?.click();});$('clear-search').onclick=()=>{$('search').value='';search();$('search').focus();};
-    $('schools').onchange=()=>{if(!$('schools').checked)$('school-note').hidden=true;renderSchools();};map.on('moveend',renderSchools);
+    $('schools').onchange=updateSchoolLayer;map.on('moveend',renderSchools);
     $('about-button').onclick=()=>$('about-dialog').showModal();$('close-about').onclick=()=>$('about-dialog').close();$('close-place').onclick=()=>$('place-dialog').close();
     for(const d of document.querySelectorAll('dialog'))d.addEventListener('click',ev=>{const r=d.getBoundingClientRect();if(ev.target===d&&(ev.clientX<r.left||ev.clientX>r.right||ev.clientY<r.top||ev.clientY>r.bottom))d.close();});
     $('loading').hidden=true;
@@ -76,7 +86,7 @@ async function main(){
       $('school-count').hidden=!allSchools;
       $('school-count').textContent=String(schools.length);
       if(allSchools)$('search').placeholder='Место или номер школы';
-      if($('schools').checked)renderSchools();
+      if($('schools').checked)updateSchoolLayer();
       if($('search').value)search();
     }).catch(()=>{$('school-count').hidden=false;$('school-count').textContent='нет данных';});
     loadAtlasData('data/photos.json').then(data=>{photoData=data;}).catch(()=>{});
