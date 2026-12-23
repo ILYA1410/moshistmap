@@ -39,3 +39,15 @@ body{font-size:16px}.intro{font-size:14px}.search-wrap input,.text-button,.check
 /* Project files in the About dialog. */
 #about-button{min-height:40px;width:100%;padding:8px 11px;border:1px solid var(--line);border-radius:6px;background:var(--pale);font-size:16px;font-weight:700}
 .project-files{display:flex;flex-wrap:wrap;gap:10px;margin:10px 0 20px}.project-files a{display:inline-flex;align-items:center;justify-content:center;min-height:42px;padding:10px 15px;border-radius:6px;font-size:14px;font-weight:700;text-decoration:none}.file-button{background:var(--blue);color:#fff!important}.file-download{border:1px solid #c9d8eb;color:var(--blue);background:#f7f9fd}.file-button:hover,.file-download:hover{filter:brightness(1.08)}
+.excursion-sign {
+  position:absolute; z-index:460; top:185px; right:25px;
+  display:inline-flex; align-items:center; gap:7px;
+  background:#fff; color:#164b8e; border:2px solid #164b8e;
+  box-shadow:inset 0 0 0 3px #fff, inset 0 0 0 4px #d53747, 0 3px 12px #173b6b35;
+  padding:10px 14px; border-radius:9px; font-size:14px; font-weight:750; text-decoration:none;
+}
+.excursion-sign:hover,.excursion-sign:focus-visible { background:#edf5ff; color:#102d57 }
+.place-story p { margin:0 0 .9em }
+@media(max-width:760px),(max-width:1000px) and (max-height:500px) {
+  .map-shell>.excursion-sign { top:111px; right:7px; padding:7px 10px; font-size:12px }
+}

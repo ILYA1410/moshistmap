@@ -1,0 +1,47 @@
+.excursion-page { display:flex; flex-direction:column; min-height:100dvh; height:auto; overflow:auto; background:#f2f6fb }
+.excursion-header { display:flex; align-items:center; gap:1.25rem; padding:.8rem 1.25rem; background:#fff; border-bottom:1px solid #c9d8eb }
+.excursion-header h1 { margin:0; color:#163e76; font-size:clamp(22px, 3vw, 34px) }
+.excursion-header .excursion-sign { position:static; white-space:nowrap }
+.excursion-workspace { flex:1; display:grid; grid-template-columns:minmax(0, 1fr) minmax(320px, 400px); height:calc(100dvh - 68px); min-height:0 }
+.excursion-map { position:relative; min-width:0; min-height:0 }
+#excursion-map { position:absolute; inset:0; background:#e5edf4 }
+.excursion-legend { position:absolute; bottom:24px; left:12px; z-index:500; padding:8px 10px; border-radius:8px; background:#fff; display:flex; gap:12px; font-size:12px; color:#143e74 }
+.excursion-legend span::before { content:''; display:inline-block; width:22px; margin-right:5px; vertical-align:middle; border-top:3px solid #1557a5 }
+.excursion-legend span+span::before { border-top:3px dashed #b6273c }
+.excursion-panel { overflow:auto; padding:18px; background:#fff; border-left:1px solid #c9d8eb; color:#15375f }
+.excursion-panel > p:first-child { margin-top:0 }
+.excursion-panel h2 { font-size:19px }
+.excursion-panel label { display:block; margin-top:10px; font-weight:650 }
+.excursion-panel select,.excursion-panel input { width:100%; margin-top:4px; border:1px solid #a3bbd5; border-radius:8px; background:white; color:inherit; font:inherit; padding:8px }
+.route-actions { display:flex; gap:8px; flex-wrap:wrap }
+.route-actions button,.excursion-stops button,#excursion-results button { cursor:pointer; background:#eef5ff; color:#143e74; border:1px solid #adc5e3; border-radius:7px; font:inherit; padding:7px 10px }
+.route-actions #build-route { background:#164b8e; color:#fff }
+.route-actions button:disabled { cursor:default; opacity:.55 }
+#excursion-results { max-height:180px; overflow:auto; border:1px solid #cee0f3; margin-top:4px; border-radius:8px }
+#excursion-results button { display:block; text-align:left; width:100%; background:white; border:0; border-radius:0 }
+#excursion-results button:hover,#excursion-results button:focus { background:#e8f2ff }
+.excursion-stops { padding-left:25px }
+.excursion-stops li { margin-bottom:6px }
+.excursion-stops li div { display:flex; gap:8px; align-items:center; justify-content:space-between }
+.excursion-stops button { padding:1px 8px }
+.route-status,.route-method { font-size:14px; color:#3f5977 }
+.route-method summary { cursor:pointer }
+.route-direction { list-style:none; padding:10px; background:#f1f6fc; border-left:4px solid #9cb6d6; border-radius:6px; font-size:14px }
+.route-direction li+li { margin-top:6px }
+.route-stop h3 { font-size:17px; margin-bottom:4px }
+.route-stop details { margin-bottom:10px }
+.route-stop summary { cursor:pointer }
+.route-gallery { display:flex; gap:8px; overflow-x:auto; margin-bottom:16px; scroll-snap-type:x proximity }
+.route-gallery figure { flex:0 0 148px; margin:0; scroll-snap-align:start }
+.route-gallery img { width:100%; height:105px; object-fit:contain; background:#ebf2fb; border-radius:8px }
+.route-gallery figcaption { font-size:12px }
+.route-gallery .photo-credit { font-size:10px; padding:3px 0 }
+.route-pin { background:#164b8e; border:2px solid white; color:#fff; box-shadow:0 1px 5px #163e76b0; display:grid; place-items:center; border-radius:50%; font-weight:750 }
+.excursion-dot { background:#164b8e; border:2px solid #fff; border-radius:50%; box-shadow:0 1px 4px #163e768a }
+.excursion-dot:hover,.excursion-dot:focus-visible { background:#c6263b; outline:2px solid #c6263b }
+@media(max-width:760px) {
+  .excursion-header { flex-wrap:wrap; padding:10px; gap:6px 12px }
+  .excursion-workspace { display:block; height:auto }
+  .excursion-map { height:55dvh; min-height:260px }
+  .excursion-panel { overflow:visible; border-left:0; border-top:1px solid #c9d8eb }
+}
