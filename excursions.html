@@ -8,36 +8,54 @@
   <title>Маршруты экскурсий — Потенциал</title>
   <link rel="icon" href="logo.png">
   <link rel="stylesheet" href="assets/vendor/leaflet.css">
-  <link rel="stylesheet" href="style.css?v=excursions-1">
-  <link rel="stylesheet" href="excursions.css?v=1">
+  <link rel="stylesheet" href="style.css?v=excursions-2">
+  <link rel="stylesheet" href="excursions.css?v=2">
   <script src="assets/vendor/leaflet.js" defer></script>
   <script src="atlas-shared.js?v=excursions-1" defer></script>
-  <script type="module" src="excursions.js?v=1"></script>
+  <script type="module" src="excursions.js?v=2"></script>
 </head>
 <body class="excursion-page">
   <header class="excursion-header">
-    <a href="./" class="excursion-sign">← Историческая карта</a>
+    <a href="./" class="excursion-brand" aria-label="Потенциал. Историческая карта">
+      <img src="logo.png" width="56" height="56" alt="">
+      <span>Потенциал<small>Историческая карта Москвы</small></span>
+    </a>
     <h1>Маршруты экскурсий</h1>
+    <a href="./" class="excursion-back"><span aria-hidden="true">←</span> К исторической карте</a>
   </header>
   <main class="excursion-workspace">
     <section class="excursion-map" aria-label="Карта для планирования экскурсии">
       <div id="excursion-map"></div>
-      <div class="excursion-legend"><span>Пешком</span><span>Метро</span></div>
+      <div class="excursion-legend"><span>Пешком</span><span>Метро и МЦК</span></div>
     </section>
     <aside class="excursion-panel" aria-label="План экскурсии">
-      <p>Выберите места на карте или найдите их по названию.</p>
-      <label for="century">Век</label>
-      <select id="century"><option value="">Все века</option></select>
-      <label for="excursion-search">Поиск достопримечательностей</label>
-      <input id="excursion-search" type="search" autocomplete="off" placeholder="Например, Кремль">
-      <div id="excursion-results" aria-live="polite" hidden></div>
-      <h2>Остановки <span id="stop-count"></span></h2>
-      <ol id="stops" class="excursion-stops"></ol>
-      <div class="route-actions">
-        <button type="button" id="build-route" disabled>Построить маршрут</button>
-        <button type="button" id="clear-route" disabled>Очистить</button>
-      </div>
-      <p id="route-status" class="route-status" role="status">Открываем карту…</p>
+      <section class="excursion-controls" aria-labelledby="excursion-select-title">
+        <h2 id="excursion-select-title">Места для экскурсии</h2>
+        <p>Отметьте места на карте или найдите их по названию.</p>
+        <div class="excursion-filters">
+          <div class="excursion-search-box">
+            <label for="excursion-search">Достопримечательность</label>
+            <input id="excursion-search" type="search" autocomplete="off" placeholder="Например, Кремль">
+          </div>
+          <div>
+            <label for="century">Век</label>
+            <select id="century"><option value="">Все века</option></select>
+          </div>
+        </div>
+        <div id="excursion-results" aria-live="polite" hidden></div>
+      </section>
+      <section class="excursion-selection" aria-labelledby="excursion-stops-title">
+        <div class="excursion-section-heading">
+          <h2 id="excursion-stops-title">Остановки</h2>
+          <span id="stop-count" aria-label="Выбрано остановок"></span>
+        </div>
+        <ol id="stops" class="excursion-stops"></ol>
+        <p id="route-status" class="route-status" role="status">Открываем карту…</p>
+        <div class="route-actions">
+          <button type="button" id="build-route" disabled>Построить маршрут <span aria-hidden="true">↗</span></button>
+          <button type="button" id="clear-route" disabled>Очистить</button>
+        </div>
+      </section>
       <section id="itinerary" aria-label="Маршрут и фотографии" hidden></section>
       <details class="route-method">
         <summary>Как рассчитан маршрут</summary>
