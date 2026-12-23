@@ -22,7 +22,17 @@ const art = type => {
   const top=drawings[type]||(type==='school'?drawings.station:classical);
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" aria-hidden="true"><ellipse cx="50" cy="88" rx="44" ry="7" fill="#284b6d30"/><g stroke-linejoin="round">${top}</g><path d="M8 84H92V89H8Z" fill="#6d8399"/></svg>`;
 };
-const iconFor=p=>L.divIcon({className:p.type==='school'?`school-marker${p.featured?' featured':''}`:'place-marker',html:p.type==='school'?'⌂':`<div class="marker-art">${art(p.type)}</div>`,iconSize:p.type==='school'?[25,25]:[59,59],iconAnchor:p.type==='school'?[12,12]:[29,52]});
+const iconFor = p => {
+  if (p.type !== 'school') {
+    return L.divIcon({className:'place-marker', html:`<div class="marker-art">${art(p.type)}</div>`,
+      iconSize:[59,59], iconAnchor:[29,52]});
+  }
+  if (p.featured) {
+    return L.divIcon({className:'school-marker featured', html:'<img src="logo.png" alt="" width="42" height="42">',
+      iconSize:[52,52], iconAnchor:[26,26], tooltipAnchor:[0,-27]});
+  }
+  return L.divIcon({className:'school-marker', html:'⌂', iconSize:[25,25], iconAnchor:[12,12]});
+};
 const normalize=s=>String(s).toLowerCase().replace(/ё/g,'е').replace(/[№.,«»"()]/g,' ').replace(/\s+/g,' ').trim();
 function link(label,url){const a=document.createElement('a');a.textContent=label;a.href=safeUrl(url);a.target='_blank';a.rel='noopener noreferrer';return a;}
 async function loadAtlasData(path) {
