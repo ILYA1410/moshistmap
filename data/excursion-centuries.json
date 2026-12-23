@@ -1,0 +1,7 @@
+[
+  {"id":"21","label":"XXI век","from":2001,"to":2100},
+  {"id":"20","label":"XX век","from":1901,"to":2000},
+  {"id":"19","label":"XIX век","from":1801,"to":1900},
+  {"id":"18","label":"XVIII век","from":1701,"to":1800},
+  {"id":"early","label":"XVII век и ранее","from":1,"to":1700}
+]
