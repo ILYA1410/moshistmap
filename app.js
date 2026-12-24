@@ -58,7 +58,17 @@ async function openPlace(p){
   $('place-content').replaceChildren(hero,credit,body);
   if(!$('place-dialog').open)$('place-dialog').showModal();
   $('place-dialog').scrollTop=0;
-  const photo=photoData[p.id];if(photo?.url){const img=new Image();img.alt=p.name;img.onload=()=>{if(activePlace===p.id){hero.replaceChildren(img);credit.replaceWith(photoCredit(photo));}};img.src=safeUrl(photo.url);}
+  const photo = p.photo || photoData[p.id];
+  if (photo?.url) {
+    const img = new Image();
+    img.alt = photo.alt || p.name;
+    img.onload = () => {
+      if (activePlace !== p.id) return;
+      hero.replaceChildren(img);
+      if (photo.page) credit.replaceWith(photoCredit(photo));
+    };
+    img.src = safeUrl(photo.url);
+  }
 }
 async function main(){
   try{
