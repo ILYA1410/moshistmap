@@ -28,7 +28,7 @@ const iconFor = p => {
       iconSize:[59,59], iconAnchor:[29,52]});
   }
   if (p.featured) {
-    return L.divIcon({className:'school-marker featured', html:'<img src="logo.png" alt="" width="42" height="42">',
+    return L.divIcon({className:'school-marker featured', html:'<img src="assets/potential-school-logo.png" alt="" width="42" height="42">',
       iconSize:[52,52], iconAnchor:[26,26], tooltipAnchor:[0,-27]});
   }
   return L.divIcon({className:'school-marker', html:'⌂', iconSize:[25,25], iconAnchor:[12,12]});
@@ -42,7 +42,7 @@ async function loadAtlasData(path) {
 }
 function placeParagraphs(place) {
   return place.type === 'school'
-    ? [place.address].filter(Boolean)
+    ? [...(place.paragraphs || []), place.address].filter(Boolean)
     : (place.paragraphs || place.description?.split(/\n+/) || []).filter(Boolean);
 }
 function addPlaceSources(parent, place) {
