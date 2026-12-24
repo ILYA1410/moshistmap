@@ -61,8 +61,9 @@ body{font-size:16px}.intro{font-size:14px}.search-wrap input,.text-button,.check
 }
 .school-marker.featured img { display:block; object-fit:contain }
 .school-marker.featured:hover,.school-marker.featured:focus-visible { box-shadow:0 0 0 3px #fff,0 0 0 6px #b23242,0 4px 12px #16386265 }
-@media(min-width:761px) {
-  .map-shell .map-heading { max-width:max(175px, calc(100% - 282px)) }
+@media (min-width:761px) and (min-height:501px), (min-width:1001px) {
+  .map-tools .excursion-sign { scale:1.15; transform-origin:top right }
+  .map-shell .map-heading { max-width:max(175px, calc(100% - 312px)) }
 }
 @media(max-width:760px),(max-width:1000px) and (max-height:500px) {
   .map-tools { gap:7px }
