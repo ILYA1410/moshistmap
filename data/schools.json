@@ -14,7 +14,8 @@
       "lat": 55.8049137,
       "lng": 37.6405456,
       "address": "Москва, Кулаков переулок, дом 7, корпус 1",
-      "source": "https://opedagoge.ru/edu/moskva/school/961",
+      "source": "https://noupotential.mskobr.ru/",
+      "sourceLabel": "Сайт школы",
       "sources": [
         "https://t.me/moscowschoolpotencial",
         "https://www.openstreetmap.org/way/27867785"
