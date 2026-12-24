@@ -49,7 +49,7 @@ function addPlaceSources(parent, place) {
   const links = document.createElement('div');
   links.className = 'place-links';
   if (place.wiki) links.append(link('Читать в Википедии', `https://ru.wikipedia.org/wiki/${encodeURIComponent(place.wiki)}`));
-  if (place.source) links.append(link('Источник', place.source));
+  if (place.source) links.append(link(place.sourceLabel || 'Источник', place.source));
   parent.append(links);
   if (place.descriptionLicense || place.textLicense) {
     const credit = document.createElement('p');
